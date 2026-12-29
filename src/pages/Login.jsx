@@ -1,13 +1,23 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
+<<<<<<< HEAD
 import { loginWithMfa, continueMfa, loginWithGoogle } from "@/lib/authMfa";
+=======
+import { loginWithMfa, continueMfa, loginWithGoogle } from "@/lib/blog/authMfa";
+>>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { LogIn, Mail, Lock, Loader2 } from "lucide-react";
+<<<<<<< HEAD
 import AuthLayout from "@/components/AuthLayout";
 import GoogleIcon from "@/components/GoogleIcon";
 import { safeReturnTo } from "@/lib/authReturnTo";
+=======
+import AuthLayout from "@/components/authlayout";
+import GoogleIcon from "@/components/goggleicon";
+import { safeReturnTo } from "@/lib/blog/authReturnTo";
+>>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
 
 export default function Login() {
   const [email, setEmail] = useState("");

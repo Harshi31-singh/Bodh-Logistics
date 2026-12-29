@@ -21,9 +21,15 @@ import SectionHeading from '@/components/site/SectionHeading';
 import Reveal from '@/components/site/Reveal';
 import StepsList from '@/components/site/StepsList';
 import FaqSection from '@/components/site/FaqSection';
+<<<<<<< HEAD
 import FreightEnquiryForm from '@/components/forms/FreightEnquiryForm';
 import TrackingBox from '@/components/site/TrackingBox';
 import TransportModes from '@/components/home/TransportModes';
+=======
+import FreightEnquiryForm from '@/components/forms/frieghtenquiryform';
+import TrackingBox from '@/components/site/TrackingBox';
+import TransportModes from '@/components/home/transportmode';
+>>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
 import { Image } from '@/components/ui/image';
 import { FAQS, IMAGES } from '@/lib/blog/site';
 

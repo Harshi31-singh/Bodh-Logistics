@@ -7,8 +7,13 @@ import { InputOTP, InputOTPGroup, InputOTPSlot } from "@/components/ui/input-otp
 import { Label } from "@/components/ui/label";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
 import { cn } from "@/lib/utils";
+<<<<<<< HEAD
 import { loadSignInOptions } from "@/lib/authMfaFlow";
 import { safeReturnTo } from "@/lib/authReturnTo";
+=======
+import { loadSignInOptions } from "@/lib/blog/authMfaFlow";
+import { safeReturnTo } from "@/lib/blog/authReturnTo";
+>>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
 
 // Building blocks shared by MfaFlow, MfaMethodSetup and MfaManage.
 

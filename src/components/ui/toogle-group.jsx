@@ -3,7 +3,11 @@ import * as React from "react"
 import * as ToggleGroupPrimitive from "@radix-ui/react-toggle-group"
 
 import { cn } from "@/lib/utils"
+<<<<<<< HEAD
 import { toggleVariants } from "@/components/ui/toggle"
+=======
+import { toggleVariants } from "@/components/ui/toogle"
+>>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
 
 const ToggleGroupContext = React.createContext({
   size: "default",

@@ -3,7 +3,11 @@ import { Command as CommandPrimitive } from "cmdk"
 import { Search } from "lucide-react"
 
 import { cn } from "@/lib/utils"
+<<<<<<< HEAD
 import { Dialog, DialogContent } from "@/components/ui/dialog"
+=======
+import { Dialog, DialogContent } from "@/components/ui/dialogue"
+>>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
 
 const Command = React.forwardRef(({ className, ...props }, ref) => (
   <CommandPrimitive

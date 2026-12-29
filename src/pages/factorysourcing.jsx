@@ -4,9 +4,15 @@ import PageHero from '@/components/site/PageHero';
 import BhutanSourcingSeo from '@/components/sourcing/BhutanSourcingSeo';
 import SectionHeading from '@/components/site/SectionHeading';
 import Reveal from '@/components/site/Reveal';
+<<<<<<< HEAD
 import StepsList from '@/components/site/StepList';
 import FaqSection from '@/components/site/FaqSection';
 import SourcingRequestForm from '@/components/forms/SourcingRequestForm';
+=======
+import StepsList from '@/components/site/StepsList';
+import FaqSection from '@/components/site/FaqSection';
+import SourcingRequestForm from '@/components/forms/sourcerequestform';
+>>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
 import { FAQS, IMAGES } from '@/lib/blog/site';
 
 const STEPS = [

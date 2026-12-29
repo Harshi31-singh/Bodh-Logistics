@@ -1,6 +1,10 @@
 import { useMemo } from 'react';
 import CountryCard from './CountryCard';
+<<<<<<< HEAD
 import { groupByRegion } from '@/lib/countries';
+=======
+import { groupByRegion } from '@/lib/blog/countries';
+>>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
 
 export default function CountriesGrid({ countries = [], origin = 'India' }) {
   const groups = useMemo(() => groupByRegion(countries), [countries]);

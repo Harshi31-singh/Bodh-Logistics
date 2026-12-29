@@ -1,6 +1,10 @@
 import { useEffect } from 'react';
 import { Outlet } from 'react-router-dom';
+<<<<<<< HEAD
 import { useAuth } from '@/lib/AuthContext';
+=======
+import { useAuth } from '@/lib/blog/AuthContext';
+>>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
 import UserNotRegisteredError from '@/components/UserNotRegisteredError';
 
 const DefaultFallback = () => (

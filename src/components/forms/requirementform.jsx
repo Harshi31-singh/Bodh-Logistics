@@ -4,7 +4,11 @@ import { base44 } from '@/api/base44Client';
 import FormField from '@/components/forms/FormField';
 import { buildReference } from '@/lib/blog/reference';
 import { useToast } from '@/components/ui/use-toast';
+<<<<<<< HEAD
 import { COUNTRIES } from '@/lib/countries';
+=======
+import { COUNTRIES } from '@/lib/blog/countries';
+>>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
 
 export const SERVICE_CATEGORIES = [
   'Shop from India',

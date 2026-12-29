@@ -3,7 +3,11 @@ import { ArrowLeftRight, ArrowUpRight } from 'lucide-react';
 import SectionHeading from '@/components/site/SectionHeading';
 import Reveal from '@/components/site/Reveal';
 import { SHIPPING_ROUTES, routePath } from '@/lib/blog/routes';
+<<<<<<< HEAD
 import { flagUrl } from '@/lib/countries';
+=======
+import { flagUrl } from '@/lib/blog/countries';
+>>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
 
 function RouteCard({ route }) {
   return (

@@ -3,7 +3,11 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, Info } from 'lucide-react';
 import { base44 } from '@/api/base44Client';
 import PageHero from '@/components/site/PageHero';
+<<<<<<< HEAD
 import DestinationsSection from '@/components/home/DestinationsSection';
+=======
+import DestinationsSection from '@/components/home/destinationsection';
+>>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
 import SectionHeading from '@/components/site/SectionHeading';
 import Reveal from '@/components/site/Reveal';
 import CtaSection from '@/components/home/CtaSection';

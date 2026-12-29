@@ -1,7 +1,10 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
+<<<<<<< HEAD
   FolderTree,
+=======
+>>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
   Globe2,
   Inbox,
   LayoutDashboard,
@@ -12,12 +15,21 @@ import {
 } from 'lucide-react';
 import { base44 } from '@/api/base44Client';
 import WorkspaceShell from '@/components/dashboard/WorkspaceShell';
+<<<<<<< HEAD
 import AdminOverview from '@/components/admin/AdminOverview';
 import AdminRequests from '@/components/admin/AdminRequests';
 import AdminQuotations from '@/components/admin/AdminQuotations';
 import AdminShipments from '@/components/admin/AdminShipments';
 import AdminDestinations from '@/components/admin/AdminDestinations';
 import AdminContent from '@/components/admin/AdminContent';
+=======
+import AdminOverview from '@/components/admins/adminoverview';
+import AdminRequests from '@/components/admins/adminrequest';
+import AdminQuotations from '@/components/admins/adminquatation';
+import AdminShipments from '@/components/admins/adminshipment';
+import AdminDestinations from '@/components/admins/admindestination';
+import AdminContent from '@/components/admins/admincontext';
+>>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
 
 const NAV = [
   { key: 'overview', label: 'Overview', icon: LayoutDashboard, group: 'Administration' },

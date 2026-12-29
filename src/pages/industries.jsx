@@ -1,6 +1,10 @@
 import Seo from '@/components/site/Seo';
 import PageHero from '@/components/site/PageHero';
+<<<<<<< HEAD
 import IndustriesSection from "@/components/home/industriessection";
+=======
+import IndustriesSection from "@/components/home/industriesection";
+>>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
 import SectionHeading from '@/components/site/SectionHeading';
 import Reveal from '@/components/site/Reveal';
 import CtaSection from '@/components/home/CtaSection';

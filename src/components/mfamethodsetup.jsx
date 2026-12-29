@@ -5,7 +5,11 @@ import { Loader2 } from "lucide-react";
 import {
   CodeField, CopyKeyButton, INVALID_PHONE, MfaNotice, PhoneField, ResendLine,
   defaultDialCode, isPlausiblePhone, isTouchDevice, useCooldown,
+<<<<<<< HEAD
 } from "@/components/MfaParts";
+=======
+} from "@/components/mfaparts";
+>>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
 
 const SMS_RESEND_SECONDS = 30;
 const FULL_CODE = "Enter the full 6-digit code";

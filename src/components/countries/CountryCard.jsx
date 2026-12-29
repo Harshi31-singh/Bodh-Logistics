@@ -1,6 +1,10 @@
 import { Link } from 'react-router-dom';
 import { ArrowUpRight, CheckCircle2, Clock3 } from 'lucide-react';
+<<<<<<< HEAD
 import { flagUrl } from '@/lib/countries';
+=======
+import { flagUrl } from '@/lib/blog/countries';
+>>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
 import { pathForCountry } from '@/lib/blog/routes';
 
 /**

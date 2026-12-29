@@ -6,8 +6,13 @@ import PageHero from '@/components/site/PageHero';
 import SectionHeading from '@/components/site/SectionHeading';
 import Reveal from '@/components/site/Reveal';
 import ShoppingRequestForm from '@/components/forms/ShoppingRequestForm';
+<<<<<<< HEAD
 import SourcingRequestForm from '@/components/forms/SourcingRequestForm';
 import FreightEnquiryForm from '@/components/forms/FreightEnquiryForm';
+=======
+import SourcingRequestForm from '@/components/forms/sourcerequestform';
+import FreightEnquiryForm from '@/components/forms/frieghtenquiryform';
+>>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
 import { SERVICES } from '@/lib/blog/site';
 
 const ICONS = {

@@ -10,7 +10,11 @@ import { base44 } from '@/api/base44Client';
 import WorkspaceShell from '@/components/dashboard/WorkspaceShell';
 import StatGrid from '@/components/dashboard/StatGrid';
 import RequestList from '@/components/dashboard/RequestList';
+<<<<<<< HEAD
 import QuotationList from '@/components/dashboard/QuotationList';
+=======
+import QuotationList from '@/components/dashboard/quatationlist';
+>>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
 import ShipmentList from '@/components/dashboard/ShipmentList';
 import ProfilePanel from '@/components/dashboard/ProfilePanel';
 

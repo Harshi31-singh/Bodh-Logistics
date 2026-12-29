@@ -1,7 +1,11 @@
 import { useCallback, useEffect, useState } from 'react';
 import { Loader2 } from 'lucide-react';
 import { base44 } from '@/api/base44Client';
+<<<<<<< HEAD
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from '@/components/ui/dialog';
+=======
+import { Dialog, DialogContent, DialogHeader, DialogTitle } from '@/components/ui/dialogue';
+>>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
 import StatusBadge from '@/components/dashboard/StatusBadge';
 import { useToast } from '@/components/ui/use-toast';
 import { buildReference, SERVICE_LABELS, STATUS_LABELS } from '@/lib/blog/reference';

@@ -8,7 +8,11 @@ import Reveal from '@/components/site/Reveal';
 import FaqSection from '@/components/site/FaqSection';
 import RequirementSection from '@/components/home/RequirementSection';
 import { ROUTE_PAGES } from '@/lib/blog/routePages';
+<<<<<<< HEAD
 import { flagUrl } from '@/lib/countries';
+=======
+import { flagUrl } from '@/lib/blog/countries';
+>>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
 import { IMAGES } from '@/lib/blog/site';
 
 const MODE_ICONS = [Plane, Ship, Truck];

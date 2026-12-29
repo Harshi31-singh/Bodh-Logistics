@@ -9,7 +9,11 @@ import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Separator } from "@/components/ui/separator"
 import { Sheet, SheetContent } from "@/components/ui/sheet"
+<<<<<<< HEAD
 import { Skeleton } from "@/components/ui/skeleton"
+=======
+import { Skeleton } from "@/components/ui/skelton"
+>>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
 import {
   Tooltip,
   TooltipContent,

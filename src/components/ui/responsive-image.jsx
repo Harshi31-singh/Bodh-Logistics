@@ -1,7 +1,11 @@
 import * as React from "react"
 import { cn } from "../../lib/utils"
 import { buildSrcSet, buildTransformUrl, splitImageProps } from "./image-helpers"
+<<<<<<< HEAD
 import { useResponsiveImage } from "./use-responsive-image"
+=======
+import { useResponsiveImage } from "./use-responsiveimage"
+>>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
 
 export const ResponsiveImage = React.forwardRef(
   ({ src, parsed, fittingType, focalPoint, quality, className, style, aspectRatio, onLoad, onSourceChange, ...props }, ref) => {

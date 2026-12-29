@@ -1,0 +1,18 @@
+Bodh Logistics - corrected source package
+
+1. Extract this ZIP to a folder.
+2. Open the extracted folder in VS Code.
+3. Open Terminal in VS Code.
+4. Run: npm install
+5. Run: npm run dev
+
+The node_modules folder is intentionally excluded. npm install recreates dependencies for your Windows machine.
+
+Corrections included:
+- Fixed imports pointing to the wrong lib/blog location (auth helpers, AuthContext, countries, transport).
+- Corrected component imports that used misspelled or inconsistent filenames.
+- Corrected admin component paths to the existing admins folder and dashboard quotation component path.
+- Added the missing shared cn() utility at src/lib/utils.js.
+- Corrected the app entry import casing.
+
+Note: The source import/lint checks were performed. A production Vite build could not be completed in this environment because the ZIP's installed dependencies were Windows-specific and the Linux Rolldown native binding was unavailable. Run npm install on Windows, then npm run build to verify the production build locally.

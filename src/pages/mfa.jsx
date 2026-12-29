@@ -3,12 +3,21 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Loader2, Lock, Mail } from "lucide-react";
+<<<<<<< HEAD
 import GoogleIcon from "@/components/GoogleIcon";
 import MfaFlow from "@/components/MfaFlow";
 import MfaManage from "@/components/MfaManage";
 import { MfaHeader, MfaNotice, MfaScreen, useAppInfo } from "@/components/MfaParts";
 import { finishSignIn, resumeMfa, signInToManageMfa, signInWithProvider } from "@/lib/authMfaFlow";
 import { safeReturnTo } from "@/lib/authReturnTo";
+=======
+import GoogleIcon from "@/components/goggleicon";
+import MfaFlow from "@/components/mfaflow";
+import MfaManage from "@/components/mfamanager";
+import { MfaHeader, MfaNotice, MfaScreen, useAppInfo } from "@/components/mfaparts";
+import { finishSignIn, resumeMfa, signInToManageMfa, signInWithProvider } from "@/lib/blog/authMfaFlow";
+import { safeReturnTo } from "@/lib/blog/authReturnTo";
+>>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
 
 const PROVIDERS = [
   { id: "google", flag: "enable_google_login", name: "Google" },

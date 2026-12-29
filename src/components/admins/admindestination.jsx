@@ -3,7 +3,11 @@ import { Trash2 } from 'lucide-react';
 import { base44 } from '@/api/base44Client';
 import StatusBadge from '@/components/dashboard/StatusBadge';
 import { useToast } from '@/components/ui/use-toast';
+<<<<<<< HEAD
 import { REGIONS } from '@/lib/countries';
+=======
+import { REGIONS } from '@/lib/blog/countries';
+>>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
 
 const inputClass =
   'h-10 w-full rounded-lg border border-brand-navy/12 bg-white px-3 font-body text-[12.5px] text-brand-navy outline-none focus:border-brand-royal';

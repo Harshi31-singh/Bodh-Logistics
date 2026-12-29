@@ -1,7 +1,11 @@
 import { Plane, Ship, Truck, Package, Info } from 'lucide-react';
 import SectionHeading from '@/components/site/SectionHeading';
 import Reveal from '@/components/site/Reveal';
+<<<<<<< HEAD
 import { MODE_NOTE, TRANSPORT_MODES } from '@/lib/transport';
+=======
+import { MODE_NOTE, TRANSPORT_MODES } from '@/lib/blog/transport';
+>>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
 
 const ICONS = { plane: Plane, ship: Ship, truck: Truck, package: Package };
 

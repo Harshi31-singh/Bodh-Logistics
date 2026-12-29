@@ -3,6 +3,7 @@ import { ArrowUpRight } from 'lucide-react';
 import Seo from '@/components/site/Seo';
 import Hero from '@/components/home/Hero';
 import Marquee from '@/components/site/Marquee';
+<<<<<<< HEAD
 import ServicesSection from '@/components/home/ServicesSection';
 import BhutanShoppingSection from '@/components/home/BhutanShoppingSection';
 import BhutanPlatformsSection from '@/components/home/BhutanPlatformsSection';
@@ -19,6 +20,24 @@ import GlobalFlight from '@/components/home/GlobalFlight';
 import CountriesSection from '@/components/home/CountriesSection';
 import RoutesSection from '@/components/home/RoutesSection';
 import TransportModes from '@/components/home/TransportModes';
+=======
+import ServicesSection from '@/components/home/servicesection';
+import BhutanShoppingSection from '@/components/home/BhutanShoppingSection';
+import BhutanPlatformsSection from '@/components/home/bhutanplatformsection';
+import BhutanSourcingSection from '@/components/home/BhutanSourcingSection';
+import BhutanCoverageSection from '@/components/home/BhutanCoverageSection';
+import WhySection from '@/components/home/WhySection';
+import ProcessSection from '@/components/home/processection';
+import ServiceShowcase from '@/components/home/ServiceShowcase';
+import TrackingSection from '@/components/home/trackinsection';
+import IndustriesSection from '@/components/home/industriesection';
+import BusinessHighlights from '@/components/home/bussinesshighlights';
+import BrandShowcase from '@/components/home/bhutanshowcase';
+import GlobalFlight from '@/components/home/GlobalFlight';
+import CountriesSection from '@/components/home/CountriesSection';
+import RoutesSection from '@/components/home/routesection';
+import TransportModes from '@/components/home/transportmode';
+>>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
 import RequirementSection from '@/components/home/RequirementSection';
 import FaqSection from '@/components/site/FaqSection';
 import SectionHeading from '@/components/site/SectionHeading';
