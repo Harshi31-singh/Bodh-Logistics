@@ -15,7 +15,7 @@ import ScrollToTop from './components/ScrollToTop';
 import PublicLayout from '@/components/site/PublicLayout';
 import Home from '@/pages/Home';
 import About from '@/pages/About';
-import Industries from '@/pages/Industries';
+import Industries from '@/pages/industries';
 import TrackShipment from '@/pages/TrackShipment';
 import Contact from '@/pages/Contact';
 import GetQuote from '@/pages/GetQuote';
