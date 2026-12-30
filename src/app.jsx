@@ -67,7 +67,6 @@ const AuthenticatedApp = () => {
     navigateToLogin,
   } = useAuth();
 
-  // Loading State
   if (isLoadingPublicSettings || isLoadingAuth) {
     return (
       <div className="fixed inset-0 flex items-center justify-center">
@@ -76,7 +75,6 @@ const AuthenticatedApp = () => {
     );
   }
 
-  // Authentication Error Handling
   if (authError) {
     if (authError.type === "user_not_registered") {
       return <UserNotRegisteredError />;
@@ -88,10 +86,8 @@ const AuthenticatedApp = () => {
     }
   }
 
-  // Application Routes
   return (
     <Routes>
-      {/* Public Website */}
       <Route element={<PublicLayout />}>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
@@ -110,16 +106,8 @@ const AuthenticatedApp = () => {
         <Route path="/terms" element={<Terms />} />
 
         {/* Services */}
-        <Route
-          path="/services/shop-from-india"
-          element={<ShopFromIndia />}
-        />
-
-        <Route
-          path="/services/factory-sourcing"
-          element={<FactorySourcing />}
-        />
-
+        <Route path="/services/shop-from-india" element={<ShopFromIndia />} />
+        <Route path="/services/factory-sourcing" element={<FactorySourcing />} />
         <Route
           path="/services/international-logistics"
           element={<InternationalLogistics />}
@@ -134,7 +122,6 @@ const AuthenticatedApp = () => {
           path="/shipping-from-bhutan-to-india"
           element={<RoutePage />}
         />
-
         <Route
           path="/shipping-from-india-to-:country"
           element={<RoutePage />}
@@ -145,7 +132,6 @@ const AuthenticatedApp = () => {
           path="/shopping-from-india-to-bhutan"
           element={<ShoppingFromIndiaToBhutan />}
         />
-
         <Route
           path="/india-to-bhutan-delivery"
           element={<BhutanDelivery />}
@@ -166,9 +152,7 @@ const AuthenticatedApp = () => {
       <Route
         element={
           <ProtectedRoute
-            unauthenticatedElement={
-              <Navigate to="/login" replace />
-            }
+            unauthenticatedElement={<Navigate to="/login" replace />}
           />
         }
       >
