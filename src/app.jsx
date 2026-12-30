@@ -106,8 +106,14 @@ const AuthenticatedApp = () => {
         <Route path="/terms" element={<Terms />} />
 
         {/* Services */}
-        <Route path="/services/shop-from-india" element={<ShopFromIndia />} />
-        <Route path="/services/factory-sourcing" element={<FactorySourcing />} />
+        <Route
+          path="/services/shop-from-india"
+          element={<ShopFromIndia />}
+        />
+        <Route
+          path="/services/factory-sourcing"
+          element={<FactorySourcing />}
+        />
         <Route
           path="/services/international-logistics"
           element={<InternationalLogistics />}
@@ -152,7 +158,9 @@ const AuthenticatedApp = () => {
       <Route
         element={
           <ProtectedRoute
-            unauthenticatedElement={<Navigate to="/login" replace />}
+            unauthenticatedElement={
+              <Navigate to="/login" replace />
+            }
           />
         }
       >
