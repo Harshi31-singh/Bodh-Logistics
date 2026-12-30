@@ -1,10 +1,7 @@
+
 import { useEffect } from 'react';
 import { Outlet } from 'react-router-dom';
-<<<<<<< HEAD
-import { useAuth } from '@/lib/AuthContext';
-=======
 import { useAuth } from '@/lib/blog/AuthContext';
->>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
 import UserNotRegisteredError from '@/components/UserNotRegisteredError';
 
 const DefaultFallback = () => (
@@ -13,8 +10,17 @@ const DefaultFallback = () => (
   </div>
 );
 
-export default function ProtectedRoute({ fallback = <DefaultFallback />, unauthenticatedElement }) {
-  const { isAuthenticated, isLoadingAuth, authChecked, authError, checkUserAuth } = useAuth();
+export default function ProtectedRoute({
+  fallback = <DefaultFallback />,
+  unauthenticatedElement
+}) {
+  const {
+    isAuthenticated,
+    isLoadingAuth,
+    authChecked,
+    authError,
+    checkUserAuth
+  } = useAuth();
 
   useEffect(() => {
     if (!authChecked && !isLoadingAuth) {
@@ -30,6 +36,7 @@ export default function ProtectedRoute({ fallback = <DefaultFallback />, unauthe
     if (authError.type === 'user_not_registered') {
       return <UserNotRegisteredError />;
     }
+
     return unauthenticatedElement;
   }
 

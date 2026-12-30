@@ -1,44 +1,29 @@
+
 import { Link } from 'react-router-dom';
 import { ArrowUpRight } from 'lucide-react';
+
 import Seo from '@/components/site/Seo';
-import Hero from '@/components/home/Hero';
+import Hero from '@/components/home/hero';
 import Marquee from '@/components/site/Marquee';
-<<<<<<< HEAD
-import ServicesSection from '@/components/home/ServicesSection';
-import BhutanShoppingSection from '@/components/home/BhutanShoppingSection';
-import BhutanPlatformsSection from '@/components/home/BhutanPlatformsSection';
-import BhutanSourcingSection from '@/components/home/BhutanSourcingSection';
-import BhutanCoverageSection from '@/components/home/BhutanCoverageSection';
-import WhySection from '@/components/home/WhySection';
-import ProcessSection from '@/components/home/ProcessSection';
-import ServiceShowcase from '@/components/home/ServiceShowcase';
-import TrackingSection from '@/components/home/TrackingSection';
-import IndustriesSection from '@/components/home/IndustriesSection';
-import BusinessHighlights from '@/components/home/BusinessHighlights';
-import BrandShowcase from '@/components/home/BrandShowcase';
-import GlobalFlight from '@/components/home/GlobalFlight';
-import CountriesSection from '@/components/home/CountriesSection';
-import RoutesSection from '@/components/home/RoutesSection';
-import TransportModes from '@/components/home/TransportModes';
-=======
+
 import ServicesSection from '@/components/home/servicesection';
-import BhutanShoppingSection from '@/components/home/BhutanShoppingSection';
+import BhutanShoppingSection from '@/components/home/bhutanshoppingsection';
 import BhutanPlatformsSection from '@/components/home/bhutanplatformsection';
-import BhutanSourcingSection from '@/components/home/BhutanSourcingSection';
-import BhutanCoverageSection from '@/components/home/BhutanCoverageSection';
-import WhySection from '@/components/home/WhySection';
+import BhutanSourcingSection from '@/components/home/bhutansourcingsection';
+import BhutanCoverageSection from '@/components/home/bhutancoveragesection';
+import WhySection from '@/components/home/whysection';
 import ProcessSection from '@/components/home/processection';
-import ServiceShowcase from '@/components/home/ServiceShowcase';
+import ServiceShowcase from '@/components/home/serviceshowcase';
 import TrackingSection from '@/components/home/trackinsection';
 import IndustriesSection from '@/components/home/industriesection';
 import BusinessHighlights from '@/components/home/bussinesshighlights';
 import BrandShowcase from '@/components/home/bhutanshowcase';
-import GlobalFlight from '@/components/home/GlobalFlight';
-import CountriesSection from '@/components/home/CountriesSection';
+import GlobalFlight from '@/components/home/globalflight';
+import CountriesSection from '@/components/home/countriessection';
 import RoutesSection from '@/components/home/routesection';
 import TransportModes from '@/components/home/transportmode';
->>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
-import RequirementSection from '@/components/home/RequirementSection';
+
+import RequirementSection from '@/components/home/requirementsection';
 import FaqSection from '@/components/site/FaqSection';
 import SectionHeading from '@/components/site/SectionHeading';
 import Reveal from '@/components/site/Reveal';
@@ -86,14 +71,26 @@ export default function Home() {
             name: 'Shopping, factory sourcing and logistics from India to Bhutan',
             serviceType:
               'Purchasing assistance, factory sourcing and cross-border cargo movement from India to Bhutan',
-            provider: { '@type': 'Organization', name: 'Bodh Logistics' },
-            areaServed: { '@type': 'Country', name: 'Bhutan' },
+            provider: {
+              '@type': 'Organization',
+              name: 'Bodh Logistics',
+            },
+            areaServed: {
+              '@type': 'Country',
+              name: 'Bhutan',
+            },
           },
         ]}
       />
 
       <Hero />
-      <Marquee items={MARQUEE_ITEMS} duration={38} variant="dark" />
+
+      <Marquee
+        items={MARQUEE_ITEMS}
+        duration={38}
+        variant="dark"
+      />
+
       <ServicesSection />
       <BhutanShoppingSection />
       <BhutanPlatformsSection />
@@ -103,7 +100,13 @@ export default function Home() {
       <WhySection />
       <ProcessSection />
       <ServiceShowcase />
-      <Marquee items={SERVICE_MARQUEE} duration={52} variant="light" />
+
+      <Marquee
+        items={SERVICE_MARQUEE}
+        duration={52}
+        variant="light"
+      />
+
       <GlobalFlight />
       <CountriesSection />
       <RoutesSection />
@@ -120,6 +123,7 @@ export default function Home() {
               title="The practical details, before you commit."
               description="Shopping, sourcing, warehousing, consolidation, documents and payments — explained without the sales language."
             />
+
             <Reveal delay={0.2}>
               <Link
                 to="/faqs"
@@ -130,6 +134,7 @@ export default function Home() {
               </Link>
             </Reveal>
           </div>
+
           <FaqSection items={FAQS.slice(0, 6)} />
         </div>
       </section>

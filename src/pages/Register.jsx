@@ -1,27 +1,16 @@
+
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import { base44 } from "@/api/base44Client";
-<<<<<<< HEAD
-import { continueMfa, loginWithGoogle } from "@/lib/authMfa";
-=======
 import { continueMfa, loginWithGoogle } from "@/lib/blog/authMfa";
->>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { UserPlus, Mail, Lock, Loader2 } from "lucide-react";
 import { InputOTP, InputOTPGroup, InputOTPSlot } from "@/components/ui/input-otp";
-<<<<<<< HEAD
-import AuthLayout from "@/components/AuthLayout";
-import GoogleIcon from "@/components/GoogleIcon";
-import { toast } from "@/components/ui/use-toast";
-import { safeReturnTo } from "@/lib/authReturnTo";
-=======
 import AuthLayout from "@/components/authlayout";
-import GoogleIcon from "@/components/goggleicon";
 import { toast } from "@/components/ui/use-toast";
 import { safeReturnTo } from "@/lib/blog/authReturnTo";
->>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
 
 export default function Register() {
   const [email, setEmail] = useState("");
@@ -31,15 +20,18 @@ export default function Register() {
   const [loading, setLoading] = useState(false);
   const [showOtp, setShowOtp] = useState(false);
   const [otpCode, setOtpCode] = useState("");
+
   const loginPath = "/login" + (safeReturnTo() !== "/" ? "?returnTo=" + encodeURIComponent(safeReturnTo()) : "");
 
   const handleSubmit = async (e) => {
     e.preventDefault();
     setError("");
+
     if (password !== confirmPassword) {
       setError("Passwords do not match");
       return;
     }
+
     setLoading(true);
     try {
       await base44.auth.register({ email, password });
@@ -56,14 +48,18 @@ export default function Register() {
     setLoading(true);
     try {
       const result = await base44.auth.verifyOtp({ email, otpCode });
+
       if (result?.mfa_required) {
-        // The account is already verified, so a retry here would fail; sign in again instead.
-        await continueMfa(result, safeReturnTo()).catch(() => window.location.assign(loginPath));
+        await continueMfa(result, safeReturnTo()).catch(() =>
+          window.location.assign(loginPath)
+        );
         return;
       }
+
       if (result?.access_token) {
         base44.auth.setToken(result.access_token);
       }
+
       window.location.href = safeReturnTo();
     } catch (err) {
       setError(err.message || "Invalid verification code");
@@ -86,8 +82,11 @@ export default function Register() {
   };
 
   const handleGoogle = async () => {
-    try { await loginWithGoogle(safeReturnTo()); }
-    catch (err) { setError(err.message || 'Unable to sign in with Google'); }
+    try {
+      await loginWithGoogle(safeReturnTo());
+    } catch (err) {
+      setError(err.message || "Unable to sign in with Google");
+    }
   };
 
   if (showOtp) {
@@ -102,6 +101,7 @@ export default function Register() {
             {error}
           </div>
         )}
+
         <div className="flex justify-center mb-6">
           <InputOTP
             maxLength={6}
@@ -120,6 +120,7 @@ export default function Register() {
             </InputOTPGroup>
           </InputOTP>
         </div>
+
         <Button
           className="w-full h-12 font-medium"
           onClick={handleVerify}
@@ -130,13 +131,15 @@ export default function Register() {
               <Loader2 className="w-4 h-4 mr-2 animate-spin" />
               Verifying...
             </>
-          ) : (
-            "Verify"
-          )}
+          ) : "Verify"}
         </Button>
+
         <p className="text-center text-sm text-muted-foreground mt-4">
           Didn't receive the code?{" "}
-          <button onClick={handleResend} className="text-primary font-medium hover:underline">
+          <button
+            onClick={handleResend}
+            className="text-primary font-medium hover:underline"
+          >
             Resend
           </button>
         </p>
@@ -152,10 +155,7 @@ export default function Register() {
       footer={
         <>
           Already have an account?{" "}
-          <Link
-            to={loginPath}
-            className="text-primary font-medium hover:underline"
-          >
+          <Link to={loginPath} className="text-primary font-medium hover:underline">
             Log in
           </Link>
         </>
@@ -166,7 +166,6 @@ export default function Register() {
         className="w-full h-12 text-sm font-medium mb-6"
         onClick={handleGoogle}
       >
-        <GoogleIcon className="w-5 h-5 mr-2" />
         Continue with Google
       </Button>
 
@@ -189,7 +188,7 @@ export default function Register() {
         <div className="space-y-2">
           <Label htmlFor="email">Email</Label>
           <div className="relative">
-            <Mail className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" aria-hidden="true" />
+            <Mail className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
             <Input
               id="email"
               type="email"
@@ -203,10 +202,11 @@ export default function Register() {
             />
           </div>
         </div>
+
         <div className="space-y-2">
           <Label htmlFor="password">Password</Label>
           <div className="relative">
-            <Lock className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" aria-hidden="true" />
+            <Lock className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
             <Input
               id="password"
               type="password"
@@ -219,10 +219,11 @@ export default function Register() {
             />
           </div>
         </div>
+
         <div className="space-y-2">
           <Label htmlFor="confirm">Confirm Password</Label>
           <div className="relative">
-            <Lock className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" aria-hidden="true" />
+            <Lock className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
             <Input
               id="confirm"
               type="password"
@@ -235,15 +236,18 @@ export default function Register() {
             />
           </div>
         </div>
-        <Button type="submit" className="w-full h-12 font-medium" disabled={loading}>
+
+        <Button
+          type="submit"
+          className="w-full h-12 font-medium"
+          disabled={loading}
+        >
           {loading ? (
             <>
               <Loader2 className="w-4 h-4 mr-2 animate-spin" />
               Creating account...
             </>
-          ) : (
-            "Create account"
-          )}
+          ) : "Create account"}
         </Button>
       </form>
     </AuthLayout>

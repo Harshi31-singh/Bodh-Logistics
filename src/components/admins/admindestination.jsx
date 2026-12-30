@@ -1,13 +1,10 @@
+
 import { useCallback, useEffect, useState } from 'react';
 import { Trash2 } from 'lucide-react';
 import { base44 } from '@/api/base44Client';
 import StatusBadge from '@/components/dashboard/StatusBadge';
 import { useToast } from '@/components/ui/use-toast';
-<<<<<<< HEAD
-import { REGIONS } from '@/lib/countries';
-=======
 import { REGIONS } from '@/lib/blog/countries';
->>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
 
 const inputClass =
   'h-10 w-full rounded-lg border border-brand-navy/12 bg-white px-3 font-body text-[12.5px] text-brand-navy outline-none focus:border-brand-royal';
@@ -26,7 +23,10 @@ export default function AdminDestinations() {
   });
 
   const load = useCallback(async () => {
-    const page = await base44.entities.Destination.filter({}, { sort: 'order', limit: 100 });
+    const page = await base44.entities.Destination.filter(
+      {},
+      { sort: 'order', limit: 100 }
+    );
     setRows(page.items ?? page ?? []);
   }, []);
 
@@ -36,10 +36,15 @@ export default function AdminDestinations() {
 
   const add = async (event) => {
     event.preventDefault();
+
     if (!form.country.trim() || !form.code.trim()) {
-      toast({ title: 'Country and code are required', variant: 'destructive' });
+      toast({
+        title: 'Country and code are required',
+        variant: 'destructive',
+      });
       return;
     }
+
     try {
       await base44.entities.Destination.create({
         country: form.country.trim(),
@@ -48,10 +53,14 @@ export default function AdminDestinations() {
         status: form.status,
         route: form.route,
         locations: form.locations,
-        services: form.services.split(',').map((item) => item.trim()).filter(Boolean),
+        services: form.services
+          .split(',')
+          .map((item) => item.trim())
+          .filter(Boolean),
         active: true,
         order: rows.length,
       });
+
       setForm({
         country: '',
         code: '',
@@ -61,27 +70,58 @@ export default function AdminDestinations() {
         locations: '',
         services: 'Shop from India, Factory sourcing, International logistics',
       });
+
       await load();
       toast({ title: 'Destination added' });
     } catch (error) {
-      toast({ title: 'Could not add destination', description: error.message, variant: 'destructive' });
+      toast({
+        title: 'Could not add destination',
+        description: error.message,
+        variant: 'destructive',
+      });
     }
   };
 
   const toggleActive = async (destination) => {
-    await base44.entities.Destination.update(destination.id, { active: !destination.active });
-    await load();
+    try {
+      await base44.entities.Destination.update(destination.id, {
+        active: !destination.active,
+      });
+      await load();
+    } catch (error) {
+      toast({
+        title: 'Could not update destination',
+        description: error.message,
+        variant: 'destructive',
+      });
+    }
   };
 
   const setStatus = async (destination, status) => {
-    await base44.entities.Destination.update(destination.id, { status });
-    await load();
+    try {
+      await base44.entities.Destination.update(destination.id, { status });
+      await load();
+    } catch (error) {
+      toast({
+        title: 'Could not update status',
+        description: error.message,
+        variant: 'destructive',
+      });
+    }
   };
 
   const remove = async (destination) => {
-    await base44.entities.Destination.delete(destination.id);
-    await load();
-    toast({ title: 'Destination removed' });
+    try {
+      await base44.entities.Destination.delete(destination.id);
+      await load();
+      toast({ title: 'Destination removed' });
+    } catch (error) {
+      toast({
+        title: 'Could not remove destination',
+        description: error.message,
+        variant: 'destructive',
+      });
+    }
   };
 
   return (
@@ -92,21 +132,36 @@ export default function AdminDestinations() {
             No destinations configured.
           </p>
         ) : null}
+
         {rows.map((destination) => (
-          <div key={destination.id} className="flex flex-wrap items-center justify-between gap-3 border-b border-brand-navy/6 px-5 py-4 last:border-0">
+          <div
+            key={destination.id}
+            className="flex flex-wrap items-center justify-between gap-3 border-b border-brand-navy/6 px-5 py-4 last:border-0"
+          >
             <div>
               <div className="flex items-center gap-2">
                 <span className="font-heading text-[13.5px] font-semibold text-brand-navy">
                   {destination.country}
                 </span>
-                <span className="font-mono text-[10px] text-brand-navy/35">{destination.code}</span>
-                <StatusBadge status={destination.status} label={destination.status} />
+                <span className="font-mono text-[10px] text-brand-navy/35">
+                  {destination.code}
+                </span>
+                <StatusBadge
+                  status={destination.status}
+                  label={destination.status}
+                />
                 {!destination.active ? (
-                  <span className="font-mono text-[9.5px] uppercase tracking-[0.18em] text-red-500">hidden</span>
+                  <span className="font-mono text-[9.5px] uppercase tracking-[0.18em] text-red-500">
+                    hidden
+                  </span>
                 ) : null}
               </div>
-              <p className="mt-1 font-body text-[12px] text-brand-ink/55">{destination.route}</p>
+
+              <p className="mt-1 font-body text-[12px] text-brand-ink/55">
+                {destination.route}
+              </p>
             </div>
+
             <div className="flex items-center gap-2">
               <select
                 className="h-9 rounded-lg border border-brand-navy/12 bg-white px-2 font-body text-[11.5px] text-brand-navy"
@@ -116,6 +171,7 @@ export default function AdminDestinations() {
                 <option value="proposed">proposed</option>
                 <option value="confirmed">confirmed</option>
               </select>
+
               <button
                 type="button"
                 onClick={() => toggleActive(destination)}
@@ -123,6 +179,7 @@ export default function AdminDestinations() {
               >
                 {destination.active ? 'Hide' : 'Show'}
               </button>
+
               <button
                 type="button"
                 onClick={() => remove(destination)}
@@ -136,27 +193,92 @@ export default function AdminDestinations() {
         ))}
       </div>
 
-      <form onSubmit={add} className="rounded-2xl border border-brand-navy/10 bg-white p-5">
-        <p className="font-heading text-[13.5px] font-semibold text-brand-navy">Add destination</p>
+      <form
+        onSubmit={add}
+        className="rounded-2xl border border-brand-navy/10 bg-white p-5"
+      >
+        <p className="font-heading text-[13.5px] font-semibold text-brand-navy">
+          Add destination
+        </p>
+
         <div className="mt-3 space-y-2">
-          <input className={inputClass} placeholder="Country" value={form.country} onChange={(e) => setForm({ ...form, country: e.target.value })} />
+          <input
+            className={inputClass}
+            placeholder="Country"
+            value={form.country}
+            onChange={(e) =>
+              setForm({ ...form, country: e.target.value })
+            }
+          />
+
           <div className="grid grid-cols-2 gap-2">
-            <input className={inputClass} placeholder="Code (e.g. NP)" value={form.code} onChange={(e) => setForm({ ...form, code: e.target.value })} />
-            <select className={inputClass} value={form.status} onChange={(e) => setForm({ ...form, status: e.target.value })}>
+            <input
+              className={inputClass}
+              placeholder="Code (e.g. NP)"
+              value={form.code}
+              onChange={(e) =>
+                setForm({ ...form, code: e.target.value })
+              }
+            />
+
+            <select
+              className={inputClass}
+              value={form.status}
+              onChange={(e) =>
+                setForm({ ...form, status: e.target.value })
+              }
+            >
               <option value="proposed">Proposed</option>
               <option value="confirmed">Confirmed</option>
             </select>
           </div>
-          <select className={inputClass} value={form.region} onChange={(e) => setForm({ ...form, region: e.target.value })}>
+
+          <select
+            className={inputClass}
+            value={form.region}
+            onChange={(e) =>
+              setForm({ ...form, region: e.target.value })
+            }
+          >
             {REGIONS.map((region) => (
-              <option key={region} value={region}>{region}</option>
+              <option key={region} value={region}>
+                {region}
+              </option>
             ))}
           </select>
-          <input className={inputClass} placeholder="Route description" value={form.route} onChange={(e) => setForm({ ...form, route: e.target.value })} />
-          <input className={inputClass} placeholder="Locations served" value={form.locations} onChange={(e) => setForm({ ...form, locations: e.target.value })} />
-          <input className={inputClass} placeholder="Services (comma separated)" value={form.services} onChange={(e) => setForm({ ...form, services: e.target.value })} />
+
+          <input
+            className={inputClass}
+            placeholder="Route description"
+            value={form.route}
+            onChange={(e) =>
+              setForm({ ...form, route: e.target.value })
+            }
+          />
+
+          <input
+            className={inputClass}
+            placeholder="Locations served"
+            value={form.locations}
+            onChange={(e) =>
+              setForm({ ...form, locations: e.target.value })
+            }
+          />
+
+          <input
+            className={inputClass}
+            placeholder="Services (comma separated)"
+            value={form.services}
+            onChange={(e) =>
+              setForm({ ...form, services: e.target.value })
+            }
+          />
         </div>
-        <button type="submit" className="mt-3 w-full rounded-full bg-brand-navy px-4 py-2.5 font-body text-[12px] font-bold text-white">
+
+        <button
+          type="submit"
+          className="mt-3 w-full rounded-full bg-brand-navy px-4 py-2.5 font-body text-[12px] font-bold text-white"
+        >
           Add destination
         </button>
       </form>

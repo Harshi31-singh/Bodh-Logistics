@@ -1,3 +1,4 @@
+
 import { Link } from 'react-router-dom';
 import {
   ArrowRight,
@@ -15,21 +16,18 @@ import {
   Truck,
   Warehouse,
 } from 'lucide-react';
+
 import Seo from '@/components/site/Seo';
 import PageHero from '@/components/site/PageHero';
 import SectionHeading from '@/components/site/SectionHeading';
 import Reveal from '@/components/site/Reveal';
 import StepsList from '@/components/site/StepsList';
 import FaqSection from '@/components/site/FaqSection';
-<<<<<<< HEAD
-import FreightEnquiryForm from '@/components/forms/FreightEnquiryForm';
-import TrackingBox from '@/components/site/TrackingBox';
-import TransportModes from '@/components/home/TransportModes';
-=======
+
 import FreightEnquiryForm from '@/components/forms/frieghtenquiryform';
 import TrackingBox from '@/components/site/TrackingBox';
 import TransportModes from '@/components/home/transportmode';
->>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
+
 import { Image } from '@/components/ui/image';
 import { FAQS, IMAGES } from '@/lib/blog/site';
 
@@ -87,11 +85,26 @@ const SERVICES = [
 ];
 
 const STEPS = [
-  { title: 'Freight enquiry', description: 'Pickup location, destination, cargo dimensions and preferred mode.' },
-  { title: 'Route feasibility', description: 'We confirm whether the route and cargo can be served, and how.' },
-  { title: 'Transport options', description: 'You receive the modes and options available for that specific movement.' },
-  { title: 'Booking confirmation', description: 'On approval, the booking is confirmed and a shipment reference is issued.' },
-  { title: 'Tracking and delivery', description: 'Milestones are recorded as the cargo moves to the destination.' },
+  {
+    title: 'Freight enquiry',
+    description: 'Pickup location, destination, cargo dimensions and preferred mode.',
+  },
+  {
+    title: 'Route feasibility',
+    description: 'We confirm whether the route and cargo can be served, and how.',
+  },
+  {
+    title: 'Transport options',
+    description: 'You receive the modes and options available for that specific movement.',
+  },
+  {
+    title: 'Booking confirmation',
+    description: 'On approval, the booking is confirmed and a shipment reference is issued.',
+  },
+  {
+    title: 'Tracking and delivery',
+    description: 'Milestones are recorded as the cargo moves to the destination.',
+  },
 ];
 
 export default function InternationalLogistics() {
@@ -118,6 +131,7 @@ export default function InternationalLogistics() {
             title="Everything between the factory gate and the destination door."
             description="Each service below is delivered as part of a quoted scope — not as an open-ended promise. What is included, and what is not, is written into your quotation."
           />
+
           <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {SERVICES.map(({ icon: Icon, title, copy }, index) => (
               <Reveal key={title} delay={Math.min(index * 0.04, 0.24)}>
@@ -125,8 +139,14 @@ export default function InternationalLogistics() {
                   <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-light text-brand-deep transition-colors group-hover:bg-brand-orange group-hover:text-white">
                     <Icon className="h-4 w-4" />
                   </span>
-                  <h3 className="mt-4 font-heading text-[14.5px] font-semibold text-brand-navy">{title}</h3>
-                  <p className="mt-1.5 font-body text-[12.5px] leading-relaxed text-brand-ink/70">{copy}</p>
+
+                  <h3 className="mt-4 font-heading text-[14.5px] font-semibold text-brand-navy">
+                    {title}
+                  </h3>
+
+                  <p className="mt-1.5 font-body text-[12.5px] leading-relaxed text-brand-ink/70">
+                    {copy}
+                  </p>
                 </div>
               </Reveal>
             ))}
@@ -145,11 +165,13 @@ export default function InternationalLogistics() {
                 alt="Warehouse receiving area where cargo is checked and prepared for dispatch"
                 className="col-span-2 h-52 w-full rounded-2xl object-cover"
               />
+
               <Image
                 src={IMAGES.shop}
                 alt="Parcels purchased from Indian stores being consolidated before shipping"
                 className="h-40 w-full rounded-2xl object-cover"
               />
+
               <Image
                 src={IMAGES.sourcing}
                 alt="Indian factory floor where products are manufactured for export"
@@ -157,12 +179,14 @@ export default function InternationalLogistics() {
               />
             </div>
           </Reveal>
+
           <div>
             <SectionHeading
               eyebrow="Routes and coverage"
               title="We publish a route only when it can be operated."
               description="Destinations are listed with their real status. Confirmed routes are quoted directly; proposed routes are reviewed case by case before we commit to anything."
             />
+
             <div className="mt-7 flex flex-wrap gap-2.5">
               <Link
                 to="/countries"
@@ -171,6 +195,7 @@ export default function InternationalLogistics() {
                 Countries we serve
                 <ArrowUpRight className="h-3.5 w-3.5" />
               </Link>
+
               <Link
                 to="/shipping-from-bhutan-to-india"
                 className="inline-flex items-center gap-2 rounded-full border border-brand-navy/15 px-5 py-3 font-body text-[13px] font-semibold text-brand-navy hover:border-brand-orange/50"
@@ -189,6 +214,7 @@ export default function InternationalLogistics() {
             title="From enquiry to delivery, with the record kept."
             description="Documentation requirements are confirmed per destination and cargo during quotation — never assumed at dispatch."
           />
+
           <StepsList steps={STEPS} />
         </div>
       </section>
@@ -201,11 +227,21 @@ export default function InternationalLogistics() {
               title="Request a logistics quote."
               description="Package count, weight and dimensions decide which modes are viable. If an exact figure is not yet known, give the closest estimate and mark it as approximate."
             />
+
             <div className="mt-8 space-y-3">
               {[
-                { icon: Truck, text: 'Pickup coordination within India' },
-                { icon: Warehouse, text: 'Warehouse receiving and consolidation review' },
-                { icon: FileText, text: 'Documentation requirements confirmed per route' },
+                {
+                  icon: Truck,
+                  text: 'Pickup coordination within India',
+                },
+                {
+                  icon: Warehouse,
+                  text: 'Warehouse receiving and consolidation review',
+                },
+                {
+                  icon: FileText,
+                  text: 'Documentation requirements confirmed per route',
+                },
               ].map(({ icon: Icon, text }, index) => (
                 <Reveal key={text} delay={index * 0.06}>
                   <p className="flex items-center gap-3 rounded-lg border border-brand-navy/10 bg-brand-grey/60 px-4 py-3 text-[13px] text-brand-ink/70">
@@ -218,8 +254,12 @@ export default function InternationalLogistics() {
 
             <Reveal delay={0.2}>
               <div className="mt-8 rounded-2xl border border-brand-navy/10 bg-brand-navy p-6">
-                <p className="font-heading text-sm font-semibold text-white">Already have a shipment reference?</p>
+                <p className="font-heading text-sm font-semibold text-white">
+                  Already have a shipment reference?
+                </p>
+
                 <TrackingBox variant="dark" className="mt-4" />
+
                 <Link
                   to="/track-shipment"
                   className="mt-4 inline-flex items-center gap-1.5 font-body text-xs font-bold text-brand-orange"
@@ -232,8 +272,14 @@ export default function InternationalLogistics() {
           </div>
 
           <div className="rounded-[24px] border border-brand-navy/10 bg-white p-6 shadow-[0_30px_70px_-50px_rgba(244,119,33,0.55)] sm:p-8">
-            <p className="label-mono text-brand-royal">Request logistics quote</p>
-            <h3 className="mt-3 font-heading text-2xl font-semibold text-brand-navy">Cargo and route details</h3>
+            <p className="label-mono text-brand-royal">
+              Request logistics quote
+            </p>
+
+            <h3 className="mt-3 font-heading text-2xl font-semibold text-brand-navy">
+              Cargo and route details
+            </h3>
+
             <div className="mt-6">
               <FreightEnquiryForm />
             </div>
@@ -243,7 +289,11 @@ export default function InternationalLogistics() {
 
       <section id="faqs" className="bg-brand-grey py-20 sm:py-24">
         <div className="container-bodh grid gap-12 lg:grid-cols-[0.8fr_1.2fr]">
-          <SectionHeading eyebrow="Logistics FAQs" title="Freight questions, answered." />
+          <SectionHeading
+            eyebrow="Logistics FAQs"
+            title="Freight questions, answered."
+          />
+
           <FaqSection items={[FAQS[5], FAQS[6], FAQS[7], FAQS[9]]} />
         </div>
       </section>
@@ -253,11 +303,15 @@ export default function InternationalLogistics() {
           <Reveal>
             <div className="flex flex-col items-start gap-5 rounded-[24px] bg-brand-navy px-6 py-10 sm:px-10 lg:flex-row lg:items-center lg:justify-between">
               <div>
-                <p className="label-mono text-brand-orange">Something not listed?</p>
+                <p className="label-mono text-brand-orange">
+                  Something not listed?
+                </p>
+
                 <h2 className="mt-3 max-w-xl text-balance font-heading text-2xl font-semibold text-white sm:text-3xl">
                   Customised shipping solutions, scoped around your requirement.
                 </h2>
               </div>
+
               <Link
                 to="/raise-request?service=International+Shipping"
                 className="inline-flex shrink-0 items-center gap-2 rounded-full bg-brand-orange px-6 py-3.5 font-body text-sm font-bold text-white transition-colors hover:bg-brand-deep"

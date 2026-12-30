@@ -3,11 +3,7 @@ import { ArrowLeftRight, ArrowUpRight } from 'lucide-react';
 import SectionHeading from '@/components/site/SectionHeading';
 import Reveal from '@/components/site/Reveal';
 import { SHIPPING_ROUTES, routePath } from '@/lib/blog/routes';
-<<<<<<< HEAD
-import { flagUrl } from '@/lib/countries';
-=======
 import { flagUrl } from '@/lib/blog/countries';
->>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
 
 function RouteCard({ route }) {
   return (
@@ -21,8 +17,13 @@ function RouteCard({ route }) {
           height={16}
           className="h-4 w-6 rounded-[2px] object-cover ring-1 ring-brand-navy/10"
         />
-        <span className="truncate font-body text-[12px] font-medium text-brand-navy">{route.from}</span>
+
+        <span className="truncate font-body text-[12px] font-medium text-brand-navy">
+          {route.from}
+        </span>
+
         <ArrowLeftRight className="h-3 w-3 shrink-0 text-brand-orange" />
+
         <img
           src={flagUrl(route.toCode, 40)}
           alt=""
@@ -31,7 +32,10 @@ function RouteCard({ route }) {
           height={16}
           className="h-4 w-6 rounded-[2px] object-cover ring-1 ring-brand-navy/10"
         />
-        <span className="truncate font-body text-[12px] font-medium text-brand-navy">{route.to}</span>
+
+        <span className="truncate font-body text-[12px] font-medium text-brand-navy">
+          {route.to}
+        </span>
       </div>
 
       <div className="mt-3 flex flex-wrap gap-1.5">
@@ -71,7 +75,10 @@ export default function RoutesSection() {
 
         <div className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {forward.map((route, index) => (
-            <Reveal key={`${route.from}-${route.to}`} delay={Math.min(index * 0.03, 0.25)}>
+            <Reveal
+              key={`${route.from}-${route.to}`}
+              delay={Math.min(index * 0.03, 0.25)}
+            >
               <RouteCard route={route} />
             </Reveal>
           ))}
@@ -82,16 +89,21 @@ export default function RoutesSection() {
             <div className="mt-8 overflow-hidden rounded-[24px] border border-brand-orange/30 bg-white">
               <div className="grid gap-6 p-6 sm:p-8 lg:grid-cols-[1.15fr_0.85fr] lg:items-center">
                 <div>
-                  <p className="label-mono text-brand-orange">Reverse corridor</p>
+                  <p className="label-mono text-brand-orange">
+                    Reverse corridor
+                  </p>
+
                   <h3 className="mt-3 font-heading text-2xl font-semibold text-brand-navy">
                     Bhutan to India Shipping &amp; Cargo
                   </h3>
+
                   <p className="mt-3 max-w-xl font-body text-[13.5px] leading-relaxed text-brand-ink/75">
                     We are not limited to India-origin shipments. Customers can raise requests to move
                     products and goods from Bhutan into India — cross-border cargo, product
                     transportation and customised Bhutan to India solutions, planned around the
                     commodity and the destination state.
                   </p>
+
                   <ul className="mt-4 grid gap-1.5 sm:grid-cols-2">
                     {[
                       'Bhutan to India shipping',
@@ -99,13 +111,17 @@ export default function RoutesSection() {
                       'Product transportation',
                       'Customised cross-border solutions',
                     ].map((item) => (
-                      <li key={item} className="flex items-center gap-2 font-body text-[12.5px] text-brand-ink/70">
+                      <li
+                        key={item}
+                        className="flex items-center gap-2 font-body text-[12.5px] text-brand-ink/70"
+                      >
                         <span className="h-1.5 w-1.5 rounded-full bg-brand-orange" />
                         {item}
                       </li>
                     ))}
                   </ul>
                 </div>
+
                 <div className="flex flex-col gap-2.5">
                   <Link
                     to="/shipping-from-bhutan-to-india"
@@ -114,12 +130,14 @@ export default function RoutesSection() {
                     Bhutan to India shipping
                     <ArrowUpRight className="h-3.5 w-3.5" />
                   </Link>
+
                   <Link
                     to="/shipping-from-india-to-bhutan"
                     className="inline-flex items-center justify-center gap-2 rounded-full border border-brand-navy/15 px-5 py-3 font-body text-[13px] font-semibold text-brand-navy hover:border-brand-orange/50"
                   >
                     India to Bhutan shipping
                   </Link>
+
                   <p className="text-center font-body text-[11px] text-brand-ink/55">
                     Both directions supported. Other origin–destination pairs accepted on request.
                   </p>

@@ -1,13 +1,14 @@
 import { Plane, Ship, Truck, Package, Info } from 'lucide-react';
 import SectionHeading from '@/components/site/SectionHeading';
 import Reveal from '@/components/site/Reveal';
-<<<<<<< HEAD
-import { MODE_NOTE, TRANSPORT_MODES } from '@/lib/transport';
-=======
 import { MODE_NOTE, TRANSPORT_MODES } from '@/lib/blog/transport';
->>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
 
-const ICONS = { plane: Plane, ship: Ship, truck: Truck, package: Package };
+const ICONS = {
+  plane: Plane,
+  ship: Ship,
+  truck: Truck,
+  package: Package,
+};
 
 export default function TransportModes({ tone = 'light' }) {
   const isLight = tone === 'light';
@@ -27,6 +28,7 @@ export default function TransportModes({ tone = 'light' }) {
         <div className="mt-10 grid gap-4 lg:grid-cols-2">
           {TRANSPORT_MODES.map((mode, index) => {
             const Icon = ICONS[mode.icon] || Package;
+
             return (
               <Reveal key={mode.id} delay={Math.min(index * 0.06, 0.24)}>
                 <div
@@ -37,8 +39,12 @@ export default function TransportModes({ tone = 'light' }) {
                     <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-light text-brand-deep transition-colors group-hover:bg-brand-orange group-hover:text-white">
                       <Icon className="h-5 w-5" />
                     </span>
+
                     <div>
-                      <h3 className="font-heading text-lg font-semibold text-brand-navy">{mode.name}</h3>
+                      <h3 className="font-heading text-lg font-semibold text-brand-navy">
+                        {mode.name}
+                      </h3>
+
                       <p className="mt-0.5 font-body text-[12px] font-medium text-brand-royal">
                         {mode.tagline}
                       </p>
@@ -51,7 +57,10 @@ export default function TransportModes({ tone = 'light' }) {
 
                   <ul className="mt-4 grid gap-1.5 sm:grid-cols-2">
                     {mode.items.map((item) => (
-                      <li key={item} className="flex items-start gap-2 font-body text-[12px] text-brand-ink/70">
+                      <li
+                        key={item}
+                        className="flex items-start gap-2 font-body text-[12px] text-brand-ink/70"
+                      >
                         <span className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-brand-orange" />
                         {item}
                       </li>

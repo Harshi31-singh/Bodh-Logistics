@@ -1,17 +1,32 @@
+
 import * as React from "react"
 import { cn } from "../../lib/utils"
 import { buildSrcSet, buildTransformUrl, splitImageProps } from "./image-helpers"
-<<<<<<< HEAD
-import { useResponsiveImage } from "./use-responsive-image"
-=======
 import { useResponsiveImage } from "./use-responsiveimage"
->>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
 
 export const ResponsiveImage = React.forwardRef(
-  ({ src, parsed, fittingType, focalPoint, quality, className, style, aspectRatio, onLoad, onSourceChange, ...props }, ref) => {
-    const { wrapperRef, imgRef, loaded, options, handleLoad } = useResponsiveImage(
-      { parsed, fittingType, focalPoint, quality, className, onLoad, onSourceChange }, ref
-    )
+  (
+    {
+      src,
+      parsed,
+      fittingType,
+      focalPoint,
+      quality,
+      className,
+      style,
+      aspectRatio,
+      onLoad,
+      onSourceChange,
+      ...props
+    },
+    ref
+  ) => {
+    const { wrapperRef, imgRef, loaded, options, handleLoad } =
+      useResponsiveImage(
+        { parsed, fittingType, focalPoint, quality, className, onLoad, onSourceChange },
+        ref
+      )
+
     const { wrapperProps, imageProps } = splitImageProps(props)
 
     return (
@@ -23,8 +38,10 @@ export const ResponsiveImage = React.forwardRef(
         data-base44-image=""
         data-base44-image-src={src}
       >
-        {/* Contain both image layers inside the padded content box without adding an edit target. */}
-        <span data-source-location={undefined} className="block relative w-full h-full overflow-hidden">
+        <span
+          data-source-location={undefined}
+          className="block relative w-full h-full overflow-hidden"
+        >
           {options && !loaded && (
             <img
               data-source-location={undefined}
@@ -32,7 +49,10 @@ export const ResponsiveImage = React.forwardRef(
                 ...options,
                 width: 20,
                 height: options.height
-                  ? Math.max(1, Math.round((20 * options.height) / options.width))
+                  ? Math.max(
+                      1,
+                      Math.round((20 * options.height) / options.width)
+                    )
                   : undefined,
                 quality: 20,
               })}
@@ -46,6 +66,7 @@ export const ResponsiveImage = React.forwardRef(
               }}
             />
           )}
+
           {options && (
             <img
               data-source-location={undefined}
@@ -66,4 +87,5 @@ export const ResponsiveImage = React.forwardRef(
     )
   }
 )
+
 ResponsiveImage.displayName = "ResponsiveImage"

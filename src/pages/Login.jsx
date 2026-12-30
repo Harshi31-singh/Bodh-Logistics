@@ -1,43 +1,39 @@
+
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
-<<<<<<< HEAD
-import { loginWithMfa, continueMfa, loginWithGoogle } from "@/lib/authMfa";
-=======
-import { loginWithMfa, continueMfa, loginWithGoogle } from "@/lib/blog/authMfa";
->>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
+import {
+  loginWithMfa,
+  continueMfa,
+  loginWithGoogle
+} from "@/lib/blog/authMfa";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { LogIn, Mail, Lock, Loader2 } from "lucide-react";
-<<<<<<< HEAD
-import AuthLayout from "@/components/AuthLayout";
-import GoogleIcon from "@/components/GoogleIcon";
-import { safeReturnTo } from "@/lib/authReturnTo";
-=======
 import AuthLayout from "@/components/authlayout";
-import GoogleIcon from "@/components/goggleicon";
 import { safeReturnTo } from "@/lib/blog/authReturnTo";
->>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
 
 export default function Login() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
-  // Post-login destination (e.g. the MCP OAuth consent page sends users here
-  // with returnTo so the grant flow can resume). Same-origin paths only.
+
   const returnTo = safeReturnTo();
 
   const handleSubmit = async (e) => {
     e.preventDefault();
     setError("");
     setLoading(true);
+
     try {
       const result = await loginWithMfa(email, password);
+
       if (result.mfa_required) {
         await continueMfa(result, returnTo);
         return;
       }
+
       window.location.href = returnTo;
     } catch (err) {
       setError(err.message || "Invalid email or password");
@@ -47,8 +43,11 @@ export default function Login() {
   };
 
   const handleGoogle = async () => {
-    try { await loginWithGoogle(returnTo); }
-    catch (err) { setError(err.message || 'Unable to sign in with Google'); }
+    try {
+      await loginWithGoogle(returnTo);
+    } catch (err) {
+      setError(err.message || "Unable to sign in with Google");
+    }
   };
 
   return (
@@ -73,7 +72,6 @@ export default function Login() {
         className="w-full h-12 text-sm font-medium mb-6"
         onClick={handleGoogle}
       >
-        <GoogleIcon className="w-5 h-5 mr-2" />
         Continue with Google
       </Button>
 
@@ -96,12 +94,11 @@ export default function Login() {
         <div className="space-y-2">
           <Label htmlFor="email">Email</Label>
           <div className="relative">
-            <Mail className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" aria-hidden="true" />
+            <Mail className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
             <Input
               id="email"
               type="email"
               autoComplete="email"
-              autoFocus
               placeholder="you@example.com"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
@@ -110,6 +107,7 @@ export default function Login() {
             />
           </div>
         </div>
+
         <div className="space-y-2">
           <div className="flex items-center justify-between">
             <Label htmlFor="password">Password</Label>
@@ -117,8 +115,9 @@ export default function Login() {
               Forgot password?
             </Link>
           </div>
+
           <div className="relative">
-            <Lock className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" aria-hidden="true" />
+            <Lock className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
             <Input
               id="password"
               type="password"
@@ -131,6 +130,7 @@ export default function Login() {
             />
           </div>
         </div>
+
         <Button type="submit" className="w-full h-12 font-medium" disabled={loading}>
           {loading ? (
             <>

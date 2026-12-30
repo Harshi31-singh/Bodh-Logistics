@@ -1,3 +1,4 @@
+
 import { useEffect } from 'react';
 import { Link, useLocation, useParams } from 'react-router-dom';
 import { ArrowUpRight, Info, Plane, Ship, Truck } from 'lucide-react';
@@ -8,11 +9,7 @@ import Reveal from '@/components/site/Reveal';
 import FaqSection from '@/components/site/FaqSection';
 import RequirementSection from '@/components/home/RequirementSection';
 import { ROUTE_PAGES } from '@/lib/blog/routePages';
-<<<<<<< HEAD
-import { flagUrl } from '@/lib/countries';
-=======
 import { flagUrl } from '@/lib/blog/countries';
->>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
 import { IMAGES } from '@/lib/blog/site';
 
 const MODE_ICONS = [Plane, Ship, Truck];
@@ -20,16 +17,22 @@ const MODE_ICONS = [Plane, Ship, Truck];
 export default function RoutePage() {
   const { country } = useParams();
   const { pathname } = useLocation();
+
   const slug =
-    pathname === '/shipping-from-bhutan-to-india' ? 'bhutan-to-india' : country || '';
+    pathname === '/shipping-from-bhutan-to-india'
+      ? 'bhutan-to-india'
+      : country || '';
+
   const page = ROUTE_PAGES[slug];
 
   useEffect(() => {
     if (page) return undefined;
+
     const meta = document.createElement('meta');
     meta.setAttribute('name', 'prerender-status-code');
     meta.setAttribute('content', '404');
     document.head.appendChild(meta);
+
     return () => meta.remove();
   }, [page]);
 
@@ -38,13 +41,16 @@ export default function RoutePage() {
       <section className="bg-white pb-20 pt-40">
         <div className="container-bodh max-w-xl text-center">
           <p className="label-mono text-brand-royal">Route not published</p>
+
           <h1 className="mt-4 font-heading text-3xl font-semibold text-brand-navy">
             We have not published this route page yet.
           </h1>
+
           <p className="mt-4 font-body text-[14px] leading-relaxed text-brand-ink/70">
-            We only publish route pages we can describe accurately. Send us the origin and destination
-            and we will review feasibility for you.
+            We only publish route pages we can describe accurately. Send us the
+            origin and destination and we will review feasibility for you.
           </p>
+
           <div className="mt-6 flex flex-wrap justify-center gap-2.5">
             <Link
               to="/raise-request"
@@ -52,6 +58,7 @@ export default function RoutePage() {
             >
               Raise a request
             </Link>
+
             <Link
               to="/countries"
               className="rounded-full border border-brand-navy/15 px-5 py-3 font-body text-[13px] font-semibold text-brand-navy hover:border-brand-orange/50"
@@ -77,15 +84,24 @@ export default function RoutePage() {
               '@type': 'Service',
               name: page.h1,
               serviceType: 'International shipping and freight forwarding',
-              provider: { '@type': 'Organization', name: 'Bodh Logistics' },
-              areaServed: { '@type': 'Country', name: page.to },
+              provider: {
+                '@type': 'Organization',
+                name: 'Bodh Logistics',
+              },
+              areaServed: {
+                '@type': 'Country',
+                name: page.to,
+              },
             },
             {
               '@type': 'FAQPage',
               mainEntity: page.faqs.map((item) => ({
                 '@type': 'Question',
                 name: item.q,
-                acceptedAnswer: { '@type': 'Answer', text: item.a },
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: item.a,
+                },
               })),
             },
           ],
@@ -111,6 +127,7 @@ export default function RoutePage() {
                 height={30}
                 className="h-7 w-10 rounded-[3px] object-cover ring-1 ring-brand-navy/10"
               />
+
               <p className="font-heading text-lg font-semibold text-brand-navy">
                 {page.from} to {page.to}
               </p>
@@ -119,18 +136,21 @@ export default function RoutePage() {
             <div className="mt-5 rounded-xl border border-brand-orange/25 bg-brand-light/60 p-4">
               <p className="flex items-start gap-2.5 font-body text-[12.5px] leading-relaxed text-brand-ink/80">
                 <Info className="mt-0.5 h-4 w-4 shrink-0 text-brand-deep" />
-                Route availability for {page.to} is confirmed by our team per shipment. Transit time,
-                documentation and pricing are stated in writing in your quotation — nothing on this
-                page is a commitment of service.
+                Route availability for {page.to} is confirmed by our team per
+                shipment. Transit time, documentation and pricing are stated in
+                writing in your quotation — nothing on this page is a commitment
+                of service.
               </p>
             </div>
 
             <h2 className="mt-8 font-heading text-xl font-semibold text-brand-navy">
               Shipping services on this route
             </h2>
+
             <ul className="mt-4 space-y-2.5">
               {page.modes.map((mode, index) => {
                 const Icon = MODE_ICONS[index % MODE_ICONS.length];
+
                 return (
                   <li
                     key={mode}
@@ -146,6 +166,7 @@ export default function RoutePage() {
             <h2 className="mt-8 font-heading text-xl font-semibold text-brand-navy">
               Cargo we handle on this corridor
             </h2>
+
             <div className="mt-4 grid gap-2 sm:grid-cols-2">
               {page.cargo.map((item) => (
                 <p
@@ -161,6 +182,7 @@ export default function RoutePage() {
             <h2 className="mt-8 font-heading text-xl font-semibold text-brand-navy">
               Documentation and clearance
             </h2>
+
             <p className="mt-3 font-body text-[13px] leading-relaxed text-brand-ink/75">
               {page.customs}
             </p>
@@ -169,13 +191,16 @@ export default function RoutePage() {
           <Reveal delay={0.1}>
             <div className="rounded-2xl border border-brand-navy/10 bg-brand-grey/60 p-6">
               <p className="label-mono text-brand-deep">Next step</p>
+
               <h3 className="mt-3 font-heading text-lg font-semibold text-brand-navy">
                 Request a quote for {page.to}
               </h3>
+
               <p className="mt-2 font-body text-[12.5px] leading-relaxed text-brand-ink/70">
-                Send the cargo details and we will confirm what is available on this route, with the
-                scope written down.
+                Send the cargo details and we will confirm what is available on
+                this route, with the scope written down.
               </p>
+
               <div className="mt-5 space-y-2.5">
                 <Link
                   to={`/raise-request?destination=${encodeURIComponent(page.to)}`}
@@ -184,12 +209,14 @@ export default function RoutePage() {
                   Request a quote
                   <ArrowUpRight className="h-3.5 w-3.5" />
                 </Link>
+
                 <Link
                   to="/get-quote"
                   className="flex items-center justify-center gap-2 rounded-full border border-brand-navy/15 bg-white px-5 py-3 font-body text-[13px] font-semibold text-brand-navy hover:border-brand-orange/50"
                 >
                   Use the quote form
                 </Link>
+
                 <Link
                   to="/countries"
                   className="flex items-center justify-center gap-2 px-5 py-2 font-body text-[12px] font-semibold text-brand-ink/70 hover:text-brand-deep"
@@ -204,12 +231,18 @@ export default function RoutePage() {
 
       <section className="bg-brand-grey py-16 sm:py-20">
         <div className="container-bodh grid gap-10 lg:grid-cols-[0.8fr_1.2fr]">
-          <SectionHeading eyebrow="Route FAQs" title={`${page.to} shipping questions`} />
+          <SectionHeading
+            eyebrow="Route FAQs"
+            title={`${page.to} shipping questions`}
+          />
           <FaqSection items={page.faqs} />
         </div>
       </section>
 
-      <RequirementSection defaultDestination={page.to} defaultService="International Shipping" />
+      <RequirementSection
+        defaultDestination={page.to}
+        defaultService="International Shipping"
+      />
     </>
   );
 }

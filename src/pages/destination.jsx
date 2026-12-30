@@ -1,31 +1,35 @@
-import { useEffect, useState } from 'react';
-import { Link } from 'react-router-dom';
-import { ArrowRight, Info } from 'lucide-react';
-import { base44 } from '@/api/base44Client';
-import PageHero from '@/components/site/PageHero';
-<<<<<<< HEAD
-import DestinationsSection from '@/components/home/DestinationsSection';
-=======
-import DestinationsSection from '@/components/home/destinationsection';
->>>>>>> 2cb193be606776a8ba198d57d5cad65645a5b9ae
-import SectionHeading from '@/components/site/SectionHeading';
-import Reveal from '@/components/site/Reveal';
-import CtaSection from '@/components/home/CtaSection';
-import { DESTINATIONS, IMAGES } from '@/lib/blog/site';
+
+import { useEffect, useState } from "react"
+import { Link } from "react-router-dom"
+import { ArrowRight, Info } from "lucide-react"
+
+import { base44 } from "@/api/base44Client"
+import PageHero from "@/components/site/PageHero"
+import DestinationsSection from "@/components/home/destinationsection"
+import SectionHeading from "@/components/site/SectionHeading"
+import Reveal from "@/components/site/Reveal"
+import CtaSection from "@/components/home/ctasection"
+import { DESTINATIONS, IMAGES } from "@/lib/blog/site"
 
 export default function Destinations() {
-  const [destinations, setDestinations] = useState(DESTINATIONS);
+  const [destinations, setDestinations] = useState(DESTINATIONS)
 
   useEffect(() => {
-    base44.entities.Destination.filter({ active: true }, { sort: 'order' })
+    base44.entities.Destination.filter(
+      { active: true },
+      { sort: "order" }
+    )
       .then((page) => {
-        const items = page.items ?? page;
-        if (items && items.length > 0) setDestinations(items);
+        const items = page.items ?? page
+
+        if (items && items.length > 0) {
+          setDestinations(items)
+        }
       })
       .catch(() => {
-        /* destination list falls back to the published defaults */
-      });
-  }, []);
+        // Destination list falls back to the published defaults.
+      })
+  }, [])
 
   return (
     <>
@@ -46,27 +50,41 @@ export default function Destinations() {
             title="A route is published when it can be operated."
             description="We do not list a country to look bigger. Destinations move from proposed to confirmed once the transport, documentation and receiving arrangements behind them are in place."
           />
+
           <div className="space-y-4">
             {[
-              { title: 'Proposed', copy: 'Under evaluation. Enquiries are welcome and reviewed case by case.' },
-              { title: 'Confirmed', copy: 'Operational. Quotations are issued against this route with the listed services.' },
+              {
+                title: "Proposed",
+                copy: "Under evaluation. Enquiries are welcome and reviewed case by case.",
+              },
+              {
+                title: "Confirmed",
+                copy: "Operational. Quotations are issued against this route with the listed services.",
+              },
             ].map((item, index) => (
               <Reveal key={item.title} delay={index * 0.08}>
                 <div className="rounded-xl border border-brand-navy/10 bg-brand-grey/60 p-5">
-                  <p className="font-heading text-sm font-semibold text-brand-navy">{item.title}</p>
-                  <p className="mt-1.5 text-[13px] leading-relaxed text-brand-ink/60">{item.copy}</p>
+                  <p className="font-heading text-sm font-semibold text-brand-navy">
+                    {item.title}
+                  </p>
+                  <p className="mt-1.5 text-[13px] leading-relaxed text-brand-ink/60">
+                    {item.copy}
+                  </p>
                 </div>
               </Reveal>
             ))}
+
             <Reveal delay={0.2}>
               <div className="flex items-start gap-3 rounded-xl border border-brand-orange/25 bg-brand-orange/5 p-5">
                 <Info className="mt-0.5 h-4 w-4 shrink-0 text-brand-orange" />
                 <p className="text-[12.5px] leading-relaxed text-brand-ink/70">
-                  A proposed route is not a commitment of service. Feasibility, transit time and pricing are
-                  confirmed in writing before any booking is accepted.
+                  A proposed route is not a commitment of service. Feasibility,
+                  transit time and pricing are confirmed in writing before any
+                  booking is accepted.
                 </p>
               </div>
             </Reveal>
+
             <Reveal delay={0.25}>
               <Link
                 to="/get-quote"
@@ -82,5 +100,5 @@ export default function Destinations() {
 
       <CtaSection />
     </>
-  );
+  )
 }
