@@ -11,7 +11,7 @@ import {
 } from "react-router-dom";
 
 // Authentication
-import ProtectedRoute from "@/components/ProtectedRoute";
+import ProtectedRoute from "@/components/protectedroute";
 import Login from "@/pages/Login";
 import Register from "@/pages/Register";
 import ForgotPassword from "@/pages/ForgotPassword";
@@ -23,7 +23,7 @@ import PageNotFound from "@/lib/blog/PageNotFound";
 
 // Common Components
 import ScrollToTop from "./components/ScrollToTop";
-import PublicLayout from "@/components/site/PublicLayout";
+import PublicLayout from "@/components/site/publiclayout";
 
 // Main Pages
 import Home from "@/pages/home";
