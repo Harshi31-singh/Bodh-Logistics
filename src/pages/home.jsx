@@ -4,7 +4,7 @@ import { ArrowUpRight } from 'lucide-react';
 
 import Seo from '@/components/site/Seo';
 import Hero from '@/components/home/hero';
-import Marquee from '@/components/site/Marquee';
+import Marquee from '@/components/site/marquee';
 
 import ServicesSection from '@/components/home/servicesection';
 import BhutanShoppingSection from '@/components/home/bhutanshoppingsection';
