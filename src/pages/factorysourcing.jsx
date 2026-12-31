@@ -1,7 +1,7 @@
 
 import { Cpu, Factory, Package, Shirt, ShoppingBag, Wrench } from 'lucide-react';
 import Seo from '@/components/site/Seo';
-import PageHero from '@/components/site/PageHero';
+import PageHero from '@/components/site/pagehero';
 import SectionHeading from '@/components/site/sectionheading';
 import Reveal from '@/components/site/reveal';
 import StepsList from '@/components/site/StepsList';

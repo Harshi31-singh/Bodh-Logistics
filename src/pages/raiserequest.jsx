@@ -2,7 +2,7 @@ import { ClipboardCheck, MessagesSquare, PackageSearch } from 'lucide-react';
 import Seo from '@/components/site/Seo';
 import PageHero from '@/components/site/PageHero';
 import Reveal from '@/components/site/reveal';
-import RequirementSection from '@/components/home/RequirementSection';
+import RequirementSection from '@/components/home/requirementsection';
 
 const STEPS = [
   {
