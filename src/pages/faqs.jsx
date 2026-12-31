@@ -1,7 +1,7 @@
 import Seo from '@/components/site/Seo';
 import PageHero from '@/components/site/PageHero';
 import FaqSection from '@/components/site/FaqSection';
-import CtaSection from '@/components/home/CtaSection';
+import CtaSection from '@/components/home/ctasection';
 import { FAQS } from '@/lib/blog/site';
 import { BHUTAN_FAQS } from '@/lib/blog/bhutan';
 

@@ -25,8 +25,8 @@ import TransportModes from '@/components/home/transportmode';
 
 import RequirementSection from '@/components/home/requirementsection';
 import FaqSection from '@/components/site/FaqSection';
-import SectionHeading from '@/components/site/SectionHeading';
-import Reveal from '@/components/site/Reveal';
+import SectionHeading from '@/components/site/sectionheading';
+import Reveal from '@/components/site/reveal';
 import { FAQS } from '@/lib/blog/site';
 
 const MARQUEE_ITEMS = [

@@ -1,7 +1,7 @@
 import { ClipboardList, Headset, Layers, Link2, Radar, Search } from 'lucide-react';
 import { BENEFITS } from '@/lib/blog/site';
-import SectionHeading from '@/components/site/SectionHeading';
-import Reveal from '@/components/site/Reveal';
+import SectionHeading from '@/components/site/sectionheading';
+import Reveal from '@/components/site/reveal';
 
 const ICONS = {
   layers: Layers,

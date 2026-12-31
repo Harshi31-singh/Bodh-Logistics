@@ -2,9 +2,9 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, Compass, ShieldCheck, Target } from 'lucide-react';
 import Seo from '@/components/site/Seo';
 import PageHero from '@/components/site/PageHero';
-import SectionHeading from '@/components/site/SectionHeading';
-import Reveal from '@/components/site/Reveal';
-import CtaSection from '@/components/home/CtaSection';
+import SectionHeading from '@/components/site/sectionheading';
+import Reveal from '@/components/site/reveal';
+import CtaSection from '@/components/home/ctasection';
 import { IMAGES } from '@/lib/blog/site';
 
 const PRINCIPLES = [

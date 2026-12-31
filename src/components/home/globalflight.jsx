@@ -1,4 +1,4 @@
-import Reveal from '@/components/site/Reveal';
+import Reveal from '@/components/site/reveal';
 
 const ORIGIN = { x: 620, y: 258, label: 'India' };
 

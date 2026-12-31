@@ -1,8 +1,8 @@
 import { Clock, Mail, MapPin, Phone } from 'lucide-react';
 import Seo from '@/components/site/Seo';
 import PageHero from '@/components/site/PageHero';
-import SectionHeading from '@/components/site/SectionHeading';
-import Reveal from '@/components/site/Reveal';
+import SectionHeading from '@/components/site/sectionheading';
+import Reveal from '@/components/site/reveal';
 import ContactForm from '@/components/site/ContactForm';
 import useSiteSettings from '@/hooks/usesitesetting';
 import { WhatsAppIcon } from '@/components/site/SocialIcons';

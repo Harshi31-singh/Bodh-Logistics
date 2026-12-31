@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import Reveal from '@/components/site/Reveal';
+import Reveal from '@/components/site/reveal';
 
 const BRANDS_ROW_1 = [
   { name: 'Amazon India', url: 'https://www.amazon.in', domain: 'amazon.in', color: '#FF9900', tint: '#FFF3E0' },

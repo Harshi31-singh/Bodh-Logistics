@@ -2,8 +2,8 @@ import { Link } from 'react-router-dom';
 import { ArrowUpRight, Factory, Ship, ShoppingBag } from 'lucide-react';
 import { Image } from '@/components/ui/image';
 import { SERVICES } from '@/lib/blog/site';
-import SectionHeading from '@/components/site/SectionHeading';
-import Reveal from '@/components/site/Reveal';
+import SectionHeading from '@/components/site/sectionheading';
+import Reveal from '@/components/site/reveal';
 
 const ICONS = { 'shop-from-india': ShoppingBag, 'factory-sourcing': Factory, 'international-logistics': Ship };
 

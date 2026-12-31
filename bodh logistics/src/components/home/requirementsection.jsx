@@ -1,5 +1,5 @@
 import { Clock, Mail, MessageCircle, Phone } from 'lucide-react';
-import Reveal from '@/components/site/Reveal';
+import Reveal from '@/components/site/reveal';
 import RequirementForm from '@/components/forms/RequirementForm';
 import useSiteSettings from '@/hooks/usesitesetting';
 import { PHONE_DISPLAY, PHONE_TEL, WHATSAPP_URL } from '@/lib/blog/brand';

@@ -1,8 +1,8 @@
 import { Link } from 'react-router-dom';
 import { ArrowUpRight, Check } from 'lucide-react';
-import SectionHeading from '@/components/site/SectionHeading';
-import Reveal from '@/components/site/Reveal';
-import QuestionList from '@/components/site/QuestionList';
+import SectionHeading from '@/components/site/sectionheading';
+import Reveal from '@/components/site/reveal';
+import QuestionList from '@/components/site/questionlist';
 import { SHOPPING_INTENTS } from '@/lib/blog/bhutan';
 
 const POINTS = [

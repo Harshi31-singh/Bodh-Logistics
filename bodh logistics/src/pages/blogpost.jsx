@@ -2,9 +2,9 @@ import { useEffect } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { ArrowLeft, ArrowUpRight, Clock } from 'lucide-react';
 import Seo from '@/components/site/Seo';
-import Reveal from '@/components/site/Reveal';
-import QuestionList from '@/components/site/QuestionList';
-import CtaSection from '@/components/home/CtaSection';
+import Reveal from '@/components/site/reveal';
+import QuestionList from '@/components/site/questionlist';
+import CtaSection from '@/components/home/ctasection';
 import { getPost, relatedPosts } from '@/lib/blog';
 import { IMAGES } from '@/lib/blog/site';
 

@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, Check } from 'lucide-react';
 import { Image } from '@/components/ui/image';
 import { SERVICES } from '@/lib/blog/site';
-import Reveal from '@/components/site/Reveal';
+import Reveal from '@/components/site/reveal';
 
 const CTA_LABEL = {
   'shop-from-india': 'Start Shopping Request',

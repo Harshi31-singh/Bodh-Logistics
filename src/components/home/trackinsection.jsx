@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight, PackageCheck, Radar, Truck } from 'lucide-react';
 import TrackingBox from '@/components/site/TrackingBox';
-import Reveal from '@/components/site/Reveal';
+import Reveal from '@/components/site/reveal';
 
 const MILESTONES = [
   { icon: PackageCheck, label: 'Received at warehouse' },

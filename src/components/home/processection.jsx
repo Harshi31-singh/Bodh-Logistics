@@ -1,7 +1,7 @@
 import { motion, useReducedMotion } from 'framer-motion';
 import { PROCESS } from '@/lib/blog/site';
-import SectionHeading from '@/components/site/SectionHeading';
-import Reveal from '@/components/site/Reveal';
+import SectionHeading from '@/components/site/sectionheading';
+import Reveal from '@/components/site/reveal';
 
 export default function ProcessSection() {
   const reduce = useReducedMotion();

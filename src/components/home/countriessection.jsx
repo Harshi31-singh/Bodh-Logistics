@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { ArrowUpRight, Globe2, Plane, Ship, Truck } from 'lucide-react';
-import SectionHeading from '@/components/site/SectionHeading';
-import Reveal from '@/components/site/Reveal';
+import SectionHeading from '@/components/site/sectionheading';
+import Reveal from '@/components/site/reveal';
 import CountryTile from '@/components/countries/countriestile';
 import useDestinations from '@/hooks/usedestination';
 import { REGIONS } from '@/lib/blog/countries';

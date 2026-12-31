@@ -2,8 +2,8 @@ import { Cpu, Factory, Package, Shirt, ShoppingBag, Wrench } from 'lucide-react'
 import Seo from '@/components/site/Seo';
 import PageHero from '@/components/site/PageHero';
 import BhutanSourcingSeo from '@/components/sourcing/BhutanSourcingSeo';
-import SectionHeading from '@/components/site/SectionHeading';
-import Reveal from '@/components/site/Reveal';
+import SectionHeading from '@/components/site/sectionheading';
+import Reveal from '@/components/site/reveal';
 import StepsList from '@/components/site/StepsList';
 import FaqSection from '@/components/site/FaqSection';
 import SourcingRequestForm from '@/components/forms/sourcerequestform';

@@ -1,7 +1,7 @@
 import { Cpu, Cog, Factory, Package, Shirt, ShoppingBag, Store, Wrench } from 'lucide-react';
 import { INDUSTRIES } from '@/lib/blog/site';
-import SectionHeading from '@/components/site/SectionHeading';
-import Reveal from '@/components/site/Reveal';
+import SectionHeading from '@/components/site/sectionheading';
+import Reveal from '@/components/site/reveal';
 
 const ICONS = {
   factory: Factory,

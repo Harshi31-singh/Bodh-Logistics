@@ -4,9 +4,9 @@ import { ArrowRight, Info } from 'lucide-react';
 import { base44 } from '@/api/base44Client';
 import PageHero from '@/components/site/PageHero';
 import DestinationsSection from '@/components/home/destinationsection';
-import SectionHeading from '@/components/site/SectionHeading';
-import Reveal from '@/components/site/Reveal';
-import CtaSection from '@/components/home/CtaSection';
+import SectionHeading from '@/components/site/sectionheading';
+import Reveal from '@/components/site/reveal';
+import CtaSection from '@/components/home/ctasection';
 import { DESTINATIONS, IMAGES } from '@/lib/blog/site';
 
 export default function Destinations() {

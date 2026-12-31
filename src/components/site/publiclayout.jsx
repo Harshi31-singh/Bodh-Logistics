@@ -1,6 +1,6 @@
 import { Outlet } from 'react-router-dom';
 import SiteHeader from './SiteHeader';
-import SiteFooter from './SiteFooter';
+import SiteFooter from './sitefooter';
 import WhatsAppFloat from './whatsappfloat';
 
 export default function PublicLayout() {

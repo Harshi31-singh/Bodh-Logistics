@@ -1,8 +1,8 @@
 import { Link } from 'react-router-dom';
 import { ArrowUpRight } from 'lucide-react';
-import SectionHeading from '@/components/site/SectionHeading';
-import Reveal from '@/components/site/Reveal';
-import QuestionList from '@/components/site/QuestionList';
+import SectionHeading from '@/components/site/sectionheading';
+import Reveal from '@/components/site/reveal';
+import QuestionList from '@/components/site/questionlist';
 import { BHUTAN_FAQS } from '@/lib/blog/bhutan';
 
 const PILLARS = [
