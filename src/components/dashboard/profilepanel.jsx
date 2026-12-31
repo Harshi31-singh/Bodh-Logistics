@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Loader2, Save } from 'lucide-react';
-import { base44 } from '@/api/base44Client';
+import { base44 } from '@/api/base44client';
 import { useToast } from '@/components/ui/use-toast';
 
 const inputClass =

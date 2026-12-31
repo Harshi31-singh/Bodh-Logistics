@@ -1,4 +1,4 @@
-import { ROUTE_PAGES } from './routePages.js';
+import { ROUTE_PAGES } from './routePages';
 
 // Corridors Bodh Logistics accepts enquiries for. Nothing here is a promise of
 // service: each card states that feasibility is confirmed in writing.

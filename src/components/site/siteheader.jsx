@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { ArrowUpRight, Menu, X } from 'lucide-react';
-import BrandLogo from './BrandLogo';
+import BrandLogo from './brandlogo';
 
 const NAV = [
   { label: 'Home', to: '/' },

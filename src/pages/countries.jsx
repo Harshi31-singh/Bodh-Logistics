@@ -1,10 +1,10 @@
 import { Link } from 'react-router-dom';
 import { ArrowLeftRight, ArrowUpRight, Info } from 'lucide-react';
-import Seo from '@/components/site/Seo';
-import PageHero from '@/components/site/PageHero';
+import Seo from '@/components/site/seo';
+import PageHero from '@/components/site/pagehero';
 import SectionHeading from '@/components/site/sectionheading';
 import Reveal from '@/components/site/reveal';
-import CountriesGrid from '@/components/countries/CountriesGrid';
+import CountriesGrid from '@/components/countries/countriesgrid';
 import CtaSection from '@/components/home/ctasection';
 import useDestinations from '@/hooks/usedestination';
 import { IMAGES } from '@/lib/blog/site';

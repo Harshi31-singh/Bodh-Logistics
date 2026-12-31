@@ -1,8 +1,8 @@
 import { useState } from 'react';
 import { Loader2 } from 'lucide-react';
-import { base44 } from '@/api/base44Client';
+import { base44 } from '@/api/base44client';
 import { useToast } from '@/components/ui/use-toast';
-import StatusBadge from './StatusBadge';
+import StatusBadge from './statusbadge';
 
 function formatAmount(amount, currency) {
   if (amount === undefined || amount === null) return '—';

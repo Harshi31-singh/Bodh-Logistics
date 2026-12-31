@@ -1,6 +1,6 @@
 
 import { useEffect, useState } from "react"
-import { base44 } from "@/api/base44Client"
+import { base44 } from "@/api/base44client"
 import { COUNTRIES } from "@/lib/blog/countries"
 
 const FALLBACK = COUNTRIES.map((item, index) => ({

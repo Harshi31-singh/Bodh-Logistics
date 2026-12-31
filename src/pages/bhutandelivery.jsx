@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { ArrowUpRight, Plane, Truck } from 'lucide-react';
-import Seo from '@/components/site/Seo';
-import PageHero from '@/components/site/PageHero';
+import Seo from '@/components/site/seo';
+import PageHero from '@/components/site/pagehero';
 import SectionHeading from '@/components/site/sectionheading';
 import Reveal from '@/components/site/reveal';
 import QuestionList from '@/components/site/questionlist';

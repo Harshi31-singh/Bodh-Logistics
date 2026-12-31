@@ -1,10 +1,10 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { AlertCircle, ArrowRight, Loader2, MapPin, Package, Ship } from 'lucide-react';
-import { base44 } from '@/api/base44Client';
-import Seo from '@/components/site/Seo';
-import PageHero from '@/components/site/PageHero';
-import TrackingTimeline from '@/components/tracking/TrackingTimeline';
+import { base44 } from '@/api/base44client';
+import Seo from '@/components/site/seo';
+import PageHero from '@/components/site/pagehero';
+import TrackingTimeline from '@/components/tracking/trackingtimeline';
 import { SERVICE_LABELS, STATUS_LABELS, SHIPMENT_STATUS_LABELS } from '@/lib/blog/reference';
 
 function formatDate(value) {

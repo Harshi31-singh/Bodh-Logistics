@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { LogOut, ArrowLeft } from 'lucide-react';
-import { base44 } from '@/api/base44Client';
+import { base44 } from '@/api/base44client';
 
 export default function WorkspaceShell({ user, nav, active, onNavigate, title, subtitle, children }) {
   const current = nav.find((item) => item.key === active);

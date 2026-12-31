@@ -2,7 +2,7 @@
 import { Link } from 'react-router-dom';
 import { ArrowUpRight } from 'lucide-react';
 
-import Seo from '@/components/site/Seo';
+import Seo from '@/components/site/seo';
 import Hero from '@/components/home/hero';
 import Marquee from '@/components/site/marquee';
 
@@ -24,7 +24,7 @@ import RoutesSection from '@/components/home/routesection';
 import TransportModes from '@/components/home/transportmode';
 
 import RequirementSection from '@/components/home/requirementsection';
-import FaqSection from '@/components/site/FaqSection';
+import FaqSection from '@/components/site/faqsection';
 import SectionHeading from '@/components/site/sectionheading';
 import Reveal from '@/components/site/reveal';
 import { FAQS } from '@/lib/blog/site';

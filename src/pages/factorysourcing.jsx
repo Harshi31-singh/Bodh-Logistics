@@ -1,13 +1,13 @@
 
 import { Cpu, Factory, Package, Shirt, ShoppingBag, Wrench } from 'lucide-react';
-import Seo from '@/components/site/Seo';
+import Seo from '@/components/site/seo';
 import PageHero from '@/components/site/pagehero';
 import SectionHeading from '@/components/site/sectionheading';
 import Reveal from '@/components/site/reveal';
 import StepsList from '@/components/site/StepsList';
-import FaqSection from '@/components/site/FaqSection';
+import FaqSection from '@/components/site/faqsection';
 import SourcingRequestForm from '@/components/forms/sourcerequestform';
-import BhutanSourcingSeo from '@/components/sourcing/BhutanSourcingSeo';
+import BhutanSourcingSeo from '@/components/sourcing/bhutansourcingseo';
 import { FAQS, IMAGES } from '@/lib/blog/site';
 
 const STEPS = [

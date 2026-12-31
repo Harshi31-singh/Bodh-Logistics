@@ -11,8 +11,8 @@ import {
   Ship,
 } from 'lucide-react';
 
-import { base44 } from '@/api/base44Client';
-import WorkspaceShell from '@/components/dashboard/WorkspaceShell';
+import { base44 } from '@/api/base44client';
+import WorkspaceShell from '@/components/dashboard/workspaceshell';
 
 import AdminOverview from '@/components/admins/adminoverview';
 import AdminRequests from '@/components/admins/adminrequest';

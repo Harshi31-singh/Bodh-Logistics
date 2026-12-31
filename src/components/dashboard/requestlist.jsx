@@ -1,6 +1,6 @@
 import { ArrowUpRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import StatusBadge from './StatusBadge';
+import StatusBadge from './statusbadge';
 import { SERVICE_LABELS, STATUS_LABELS } from '@/lib/blog/reference';
 
 function formatDate(value) {

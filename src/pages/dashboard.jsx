@@ -7,7 +7,7 @@ import {
   Ship,
   UserRound,
 } from 'lucide-react';
-import { base44 } from '@/api/base44Client';
+import { base44 } from '@/api/base44client';
 
 import WorkspaceShell from '@/components/dashboard/workspaceshell';
 import StatGrid from '@/components/dashboard/statgrid';

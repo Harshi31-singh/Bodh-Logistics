@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import { appParams } from "@/lib/app-params";
 import { Button } from "@/components/ui/button";
 import { ShieldCheck, Loader2 } from "lucide-react";
-import AuthLayout from "@/components/AuthLayout";
+import AuthLayout from "@/components/authlayout";
 
 const OPERATION_VERBS = { read: "view", create: "create", update: "edit", delete: "delete" };
 const COLLAPSED_DATA_ROWS = 6;

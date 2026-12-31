@@ -1,5 +1,5 @@
 import { WHATSAPP_URL } from '@/lib/blog/brand';
-import { WhatsAppIcon } from './SocialIcons';
+import { WhatsAppIcon } from './socialicons';
 
 export default function WhatsAppFloat() {
   return (

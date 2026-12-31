@@ -2,12 +2,12 @@
 import { useEffect } from 'react';
 import { Link, useLocation, useParams } from 'react-router-dom';
 import { ArrowUpRight, Info, Plane, Ship, Truck } from 'lucide-react';
-import Seo from '@/components/site/Seo';
-import PageHero from '@/components/site/PageHero';
+import Seo from '@/components/site/seo';
+import PageHero from '@/components/site/pagehero';
 import SectionHeading from '@/components/site/sectionheading';
 import Reveal from '@/components/site/reveal';
-import FaqSection from '@/components/site/FaqSection';
-import RequirementSection from '@/components/home/RequirementSection';
+import FaqSection from '@/components/site/faqsection';
+import RequirementSection from '@/components/home/requirementsection';
 import { ROUTE_PAGES } from '@/lib/blog/routePages';
 import { flagUrl } from '@/lib/blog/countries';
 import { IMAGES } from '@/lib/blog/site';

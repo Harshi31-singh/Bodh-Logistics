@@ -1,8 +1,8 @@
 import { useState } from 'react';
 import { ChevronDown, Loader2 } from 'lucide-react';
-import { base44 } from '@/api/base44Client';
-import TrackingTimeline from '@/components/tracking/TrackingTimeline';
-import StatusBadge from './StatusBadge';
+import { base44 } from '@/api/base44client';
+import TrackingTimeline from '@/components/tracking/trackingtimeline';
+import StatusBadge from './statusbadge';
 import { SHIPMENT_STATUS_LABELS } from '@/lib/blog/reference';
 
 export default function ShipmentList({ shipments }) {

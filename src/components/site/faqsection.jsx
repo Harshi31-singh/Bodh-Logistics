@@ -4,7 +4,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from '@/components/ui/accordion';
-import Reveal from './Reveal';
+import Reveal from './reveal';
 
 export default function FaqSection({ items, className = '' }) {
   return (

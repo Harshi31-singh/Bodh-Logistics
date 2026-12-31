@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
-import { base44 } from '@/api/base44Client';
-import StatusBadge from '@/components/dashboard/StatusBadge';
+import { base44 } from '@/api/base44client';
+import StatusBadge from '@/components/dashboard/statusbadge';
 import { useToast } from '@/components/ui/use-toast';
 
 const STATUSES = ['draft', 'sent', 'approved', 'rejected'];

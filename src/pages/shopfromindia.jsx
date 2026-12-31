@@ -1,14 +1,14 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight, PackageCheck, Warehouse } from 'lucide-react';
 import { Image } from '@/components/ui/image';
-import Seo from '@/components/site/Seo';
-import PageHero from '@/components/site/PageHero';
-import BhutanShoppingBand from '@/components/shopping/BhutanShoppingBand';
+import Seo from '@/components/site/seo';
+import PageHero from '@/components/site/pagehero';
+import BhutanShoppingBand from '@/components/shopping/bhutanshoppingband';
 import SectionHeading from '@/components/site/sectionheading';
 import Reveal from '@/components/site/reveal';
 import StepsList from '@/components/site/StepsList';
-import FaqSection from '@/components/site/FaqSection';
-import ShoppingRequestForm from '@/components/forms/ShoppingRequestForm';
+import FaqSection from '@/components/site/faqsection';
+import ShoppingRequestForm from '@/components/forms/shoppingrequestform';
 import { FAQS, IMAGES } from '@/lib/blog/site';
 
 const STEPS = [

@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import { Plus } from 'lucide-react';
-import { base44 } from '@/api/base44Client';
-import StatusBadge from '@/components/dashboard/StatusBadge';
+import { base44 } from '@/api/base44client';
+import StatusBadge from '@/components/dashboard/statusbadge';
 import { useToast } from '@/components/ui/use-toast';
 import { SHIPMENT_STATUS_LABELS } from '@/lib/blog/reference';
 

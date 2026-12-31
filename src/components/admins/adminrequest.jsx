@@ -1,14 +1,14 @@
 
 import { useCallback, useEffect, useState } from 'react';
 import { Loader2 } from 'lucide-react';
-import { base44 } from '@/api/base44Client';
+import { base44 } from '@/api/base44client';
 import {
   Dialog,
   DialogContent,
   DialogHeader,
   DialogTitle,
 } from '@/components/ui/dialogue';
-import StatusBadge from '@/components/dashboard/StatusBadge';
+import StatusBadge from '@/components/dashboard/statusbadge';
 import { useToast } from '@/components/ui/use-toast';
 import {
   buildReference,

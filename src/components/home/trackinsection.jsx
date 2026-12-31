@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight, PackageCheck, Radar, Truck } from 'lucide-react';
-import TrackingBox from '@/components/site/TrackingBox';
+import TrackingBox from '@/components/site/trackingbox';
 import Reveal from '@/components/site/reveal';
 
 const MILESTONES = [

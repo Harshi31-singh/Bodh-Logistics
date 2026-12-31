@@ -1,8 +1,8 @@
 import { Link } from 'react-router-dom';
 import { ArrowUpRight, Mail, Phone } from 'lucide-react';
 import useSiteSettings from '@/hooks/usesitesetting';
-import BrandLogo from './BrandLogo';
-import { FacebookIcon, InstagramIcon, WhatsAppIcon } from './SocialIcons';
+import BrandLogo from './brandlogo';
+import { FacebookIcon, InstagramIcon, WhatsAppIcon } from './socialicons';
 import { FACEBOOK_URL, INSTAGRAM_URL, PHONE_TEL, WHATSAPP_DISPLAY, WHATSAPP_URL } from '@/lib/blog/brand';
 
 const SERVICES = [

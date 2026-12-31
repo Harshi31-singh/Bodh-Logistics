@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
-import { base44 } from '@/api/base44Client';
-import StatGrid from '@/components/dashboard/StatGrid';
-import StatusBadge from '@/components/dashboard/StatusBadge';
+import { base44 } from '@/api/base44client';
+import StatGrid from '@/components/dashboard/statgrid';
+import StatusBadge from '@/components/dashboard/statusbadge';
 import { FileText, Inbox, ReceiptText, Ship } from 'lucide-react';
 import { SERVICE_LABELS, STATUS_LABELS } from '@/lib/blog/reference';
 

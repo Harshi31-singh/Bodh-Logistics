@@ -17,15 +17,15 @@ import {
   Warehouse,
 } from 'lucide-react';
 
-import Seo from '@/components/site/Seo';
-import PageHero from '@/components/site/PageHero';
+import Seo from '@/components/site/seo';
+import PageHero from '@/components/site/pagehero';
 import SectionHeading from '@/components/site/sectionheading';
 import Reveal from '@/components/site/reveal';
 import StepsList from '@/components/site/StepsList';
-import FaqSection from '@/components/site/FaqSection';
+import FaqSection from '@/components/site/faqsection';
 
 import FreightEnquiryForm from '@/components/forms/frieghtenquiryform';
-import TrackingBox from '@/components/site/TrackingBox';
+import TrackingBox from '@/components/site/trackingbox';
 import TransportModes from '@/components/home/transportmode';
 
 import { Image } from '@/components/ui/image';

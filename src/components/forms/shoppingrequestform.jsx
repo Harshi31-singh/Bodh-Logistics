@@ -1,8 +1,8 @@
 import { useState } from 'react';
 import { CheckCircle2, Loader2, Plus, Trash2, Upload } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { base44 } from '@/api/base44Client';
-import FormField from './FormField';
+import { base44 } from '@/api/base44client';
+import FormField from './formfield';
 import { buildReference } from '@/lib/blog/reference';
 import { useToast } from '@/components/ui/use-toast';
 

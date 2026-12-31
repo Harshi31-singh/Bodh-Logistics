@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { CheckCircle2, Loader2, Paperclip, X } from 'lucide-react';
-import { base44 } from '@/api/base44Client';
-import FormField from '@/components/forms/FormField';
+import { base44 } from '@/api/base44client';
+import FormField from '@/components/forms/formfield';
 import { buildReference } from '@/lib/blog/reference';
 import { useToast } from '@/components/ui/use-toast';
 import { COUNTRIES } from '@/lib/blog/countries';

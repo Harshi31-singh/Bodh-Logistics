@@ -1,6 +1,6 @@
 
-import Seo from '@/components/site/Seo';
-import PageHero from '@/components/site/PageHero';
+import Seo from '@/components/site/seo';
+import PageHero from '@/components/site/pagehero';
 import IndustriesSection from '@/components/home/industriesection';
 import SectionHeading from '@/components/site/sectionheading';
 import Reveal from '@/components/site/reveal';

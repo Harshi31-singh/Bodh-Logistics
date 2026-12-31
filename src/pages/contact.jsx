@@ -1,11 +1,11 @@
 import { Clock, Mail, MapPin, Phone } from 'lucide-react';
-import Seo from '@/components/site/Seo';
-import PageHero from '@/components/site/PageHero';
-import SectionHeading from '@/components/site/SectionHeading';
-import Reveal from '@/components/site/Reveal';
-import ContactForm from '@/components/site/ContactForm';
+import Seo from '@/components/site/seo';
+import PageHero from '@/components/site/pagehero';
+import SectionHeading from '@/components/site/sectionheading';
+import Reveal from '@/components/site/reveal';
+import ContactForm from '@/components/site/contactform';
 import useSiteSettings from '@/hooks/usesitesetting';
-import { WhatsAppIcon } from '@/components/site/SocialIcons';
+import { WhatsAppIcon } from '@/components/site/socialicons';
 import { WHATSAPP_DISPLAY, WHATSAPP_URL } from '@/lib/blog/brand';
 
 function buildDetails({ email, phone, address, hours }) {
