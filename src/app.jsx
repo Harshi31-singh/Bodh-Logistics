@@ -16,7 +16,6 @@ import Login from "@/pages/Login";
 import Register from "@/pages/Register";
 import ForgotPassword from "@/pages/ForgotPassword";
 import ResetPassword from "@/pages/ResetPassword";
-
 import { AuthProvider, useAuth } from "@/lib/blog/AuthContext";
 import UserNotRegisteredError from "@/components/UserNotRegisteredError";
 import PageNotFound from "@/lib/blog/PageNotFound";
@@ -29,8 +28,8 @@ import PublicLayout from "@/components/site/publiclayout";
 import Home from "@/pages/home";
 import About from "@/pages/about";
 import Industries from "@/pages/industries";
-import TrackShipment from "@/pages/TrackShipment";
-import Contact from "@/pages/Contact";
+import TrackShipment from "@/pages/trackshipment";
+import Contact from "@/pages/contact";
 import GetQuote from "@/pages/getquote";
 import Faqs from "@/pages/faqs";
 import Privacy from "@/pages/privacy";
